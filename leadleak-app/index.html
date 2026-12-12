@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="LeadLeak - نظّم عملاءك المحتملين ولا تترك فرص البيع تضيع.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <title>LeadLeak | إدارة العملاء</title>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="LeadLeak">
+        <span class="logo">LL</span><span><b>LeadLeak</b><small>لا تدع فرص البيع تتسرّب</small></span>
+      </a>
+      <button id="installBtn" class="btn ghost" hidden>تثبيت التطبيق</button>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <div><p class="eyebrow">لوحة التحكم</p><h1>أدر عملاءك بذكاء.</h1><p class="sub">تابع كل فرصة بيع من أول تواصل حتى إتمام الصفقة.</p></div>
+        <button id="newLeadBtn" class="btn primary">＋ إضافة عميل</button>
+      </section>
+
+      <section class="stats" aria-label="إحصاءات العملاء">
+        <article class="stat"><span>إجمالي العملاء</span><strong id="totalStat">0</strong><small>كل الفرص المسجلة</small></article>
+        <article class="stat"><span>تحتاج متابعة</span><strong id="followStat">0</strong><small>عملاء لم يُحسموا بعد</small></article>
+        <article class="stat"><span>مواعيد اليوم</span><strong id="todayStat">0</strong><small>متابعات مستحقة اليوم</small></article>
+        <article class="stat"><span>صفقات ناجحة</span><strong id="wonStat">0</strong><small>تم البيع</small></article>
+      </section>
+
+      <section class="workspace">
+        <div class="section-head">
+          <div><p class="eyebrow">قاعدة العملاء</p><h2>عملاؤك المحتملون</h2></div>
+          <button id="exportBtn" class="btn ghost">تصدير البيانات</button>
+        </div>
+        <div class="filters">
+          <input id="searchInput" type="search" placeholder="ابحث بالاسم أو الهاتف أو المصدر..." aria-label="بحث">
+          <select id="statusFilter" aria-label="تصفية حسب الحالة">
+            <option value="all">كل الحالات</option><option value="new">جديد</option><option value="interested">مهتم</option><option value="follow">متابعة</option><option value="won">تم البيع</option><option value="lost">غير مهتم</option>
+          </select>
+        </div>
+        <div id="leadList" class="lead-list"><div class="empty"><span>✦</span><b>لا يوجد عملاء بعد</b><p>أضف أول عميل محتمل وابدأ بتنظيم فرص البيع.</p></div></div>
+      </section>
+      <p class="local-note">نسخة تجريبية: بياناتك محفوظة على هذا الجهاز والمتصفح فقط. لا تستخدمها لحفظ بيانات حساسة.</p>
+    </main>
+  </div>
+
+  <dialog id="leadDialog">
+    <form id="leadForm" class="lead-form">
+      <div class="dialog-head"><div><p class="eyebrow">فرصة جديدة</p><h2 id="dialogTitle">إضافة عميل محتمل</h2></div><button type="button" id="closeDialog" class="close" aria-label="إغلاق">×</button></div>
+      <input type="hidden" id="leadId">
+      <label>اسم العميل أو المؤسسة <input id="leadName" required maxlength="100" placeholder="مثال: متجر النور"></label>
+      <div class="form-grid">
+        <label>رقم الهاتف <input id="leadPhone" type="tel" maxlength="30" placeholder="05 / 06 / 07"></label>
+        <label>مصدر العميل <select id="leadSource"><option value="">اختر المصدر</option><option>Facebook</option><option>Instagram</option><option>WhatsApp</option><option>موقع إلكتروني</option><option>إحالة</option><option>اتصال مباشر</option><option>أخرى</option></select></label>
+      </div>
+      <div class="form-grid">
+        <label>حالة العميل <select id="leadStatus"><option value="new">جديد</option><option value="interested">مهتم</option><option value="follow">متابعة</option><option value="won">تم البيع</option><option value="lost">غير مهتم</option></select></label>
+        <label>موعد المتابعة <input id="leadDate" type="date"></label>
+      </div>
+      <label>ملاحظات <textarea id="leadNote" rows="3" maxlength="500" placeholder="احتياج العميل، العرض المقدم، الخطوة القادمة..."></textarea></label>
+      <label>رابط الصفحة أو المحادثة <input id="leadUrl" type="url" placeholder="https://..."></label>
+      <div class="dialog-actions"><button type="button" id="cancelBtn" class="btn ghost">إلغاء</button><button type="submit" class="btn primary">حفظ العميل</button></div>
+      <p id="formError" class="error" role="alert"></p>
+    </form>
+  </dialog>
+  <script src="./app.js"></script>
+</body>
+</html>
