@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "زبوني | ZBOUNI",
-  "short_name": "زبوني",
+  "name": "LeadLeak",
+  "short_name": "LeadLeak",
   "description": "إدارة العملاء المحتملين ومتابعة المبيعات من متصفح Chrome.",
   "version": "1.0.0",
   "permissions": [
@@ -9,7 +9,7 @@
     "activeTab"
   ],
   "action": {
-    "default_title": "زبوني",
+    "default_title": "LeadLeak",
     "default_popup": "popup.html"
   }
 }
