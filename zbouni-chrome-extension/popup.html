@@ -10,15 +10,20 @@
   <main class="app">
     <header class="top">
       <div class="brand"><span class="mark">LL</span><div><strong>LeadLeak</strong><small>إدارة العملاء المحتملين</small></div></div>
-      <span class="local">نسخة تجريبية</span>
+      <span class="local">48 ساعة</span>
     </header>
+    <section class="wa-info">
+      <strong>التقاط محادثات WhatsApp تلقائيًا</strong>
+      <p>افتح WhatsApp Web في هذا المتصفح. تُسجّل الإضافة المحادثات الجديدة التي ترسل فيها رسالة، وتضعها ضمن «بلا رد» بعد 48 ساعة دون رد وارد.</p>
+      <small id="waStatus">بانتظار نشاط WhatsApp Web…</small>
+    </section>
     <section class="stats">
       <div><b id="total">0</b><span>كل العملاء</span></div>
       <div><b id="follow">0</b><span>للمتابعة</span></div>
       <div><b id="won">0</b><span>تم البيع</span></div>
     </section>
     <section class="panel">
-      <h2>إضافة عميل محتمل</h2>
+      <h2>إضافة عميل يدويًا</h2>
       <form id="leadForm">
         <label>اسم العميل<input id="name" required placeholder="مثال: متجر النور"></label>
         <div class="two">
@@ -36,8 +41,8 @@
       </form>
     </section>
     <section class="list-head"><h2>قائمة العملاء</h2><input id="search" class="search" placeholder="ابحث عن عميل..."></section>
-    <div id="leads" class="leads"><div class="empty">لا توجد عملاء بعد. أضف أول عميل.</div></div>
-    <footer>بيانات هذه النسخة محفوظة محليًا في هذا المتصفح فقط.</footer>
+    <div id="leads" class="leads"><div class="empty">لا توجد عملاء بعد.</div></div>
+    <footer>تُحفظ البيانات محليًا في هذا المتصفح. لا يتم حفظ نص الرسائل.</footer>
   </main>
   <script src="popup.js"></script>
 </body>
