@@ -5,198 +5,183 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#10243e">
-<meta name="description" content="رِبحي - حاسبة الأرباح الحقيقية للتجارة الإلكترونية والدفع عند الاستلام COD">
-<title>رِبحي | حاسبة أرباح التجارة الإلكترونية</title>
+<meta name="description" content="رِبحي - حاسبة أرباح التجارة الإلكترونية بنظام الدفع عند الاستلام">
+<title>رِبحي | RIBHI</title>
 
 <style>
 :root {
-  --navy:#10243e;
-  --green:#119875;
-  --bg:#f3f6fa;
-  --white:#fff;
-  --text:#192b42;
-  --muted:#77869a;
-  --border:#e4eaf1;
-  --red:#d94b4b;
+ --navy:#10243e;
+ --green:#119875;
+ --bg:#f3f6fa;
+ --white:#fff;
+ --text:#192b42;
+ --muted:#77869a;
+ --border:#e4eaf1;
+ --red:#d94b4b;
 }
-* {box-sizing:border-box}
-body {
-  margin:0;
-  background:var(--bg);
-  color:var(--text);
-  font-family:Arial,Tahoma,sans-serif;
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:var(--bg);
+ color:var(--text);
+ font-family:Arial,Tahoma,sans-serif;
 }
-header {
-  background:var(--navy);
-  color:white;
-  padding:25px 6%;
-  border-bottom:4px solid var(--green);
+header{
+ background:var(--navy);
+ color:white;
+ padding:24px 6%;
+ border-bottom:4px solid var(--green);
 }
-.header-inner {
-  max-width:1100px;
-  margin:auto;
+.header-inner{max-width:1100px;margin:auto}
+.logo{font-size:29px;font-weight:800;margin:0}
+.logo span{color:#36d4a6}
+header p{color:#c1d0df;margin:8px 0 0;font-size:14px}
+main{max-width:1100px;margin:30px auto;padding:0 18px}
+.intro{margin-bottom:24px}
+.intro h2{font-size:25px;margin:0 0 8px}
+.intro p{color:var(--muted);line-height:1.8;margin:0}
+.panel{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:15px;
+ padding:23px;
+ margin-bottom:20px;
 }
-.logo {
-  font-size:30px;
-  font-weight:800;
-  margin:0;
+.panel-title{font-size:18px;margin:0 0 20px}
+.fields{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:17px;
 }
-.logo span {color:#36d4a6}
-header p {
-  margin:8px 0 0;
-  color:#c1d0df;
-  font-size:14px;
+.field label{
+ display:block;
+ font-size:13px;
+ font-weight:bold;
+ margin-bottom:8px;
 }
-main {
-  max-width:1100px;
-  margin:32px auto;
-  padding:0 18px;
+.field input{
+ width:100%;
+ border:1px solid #dce4ed;
+ border-radius:9px;
+ padding:13px;
+ font-size:16px;
+ outline:none;
 }
-.intro {margin-bottom:25px}
-.intro h2 {font-size:25px;margin:0 0 9px}
-.intro p {
-  color:var(--muted);
-  line-height:1.8;
-  margin:0;
+.field input:focus{border-color:var(--green)}
+.hint{font-size:11px;color:var(--muted);margin-top:6px}
+button{
+ cursor:pointer;
+ border:0;
+ border-radius:9px;
+ padding:12px 17px;
+ font-size:14px;
+ font-weight:bold;
 }
-.panel {
-  background:white;
-  border:1px solid var(--border);
-  border-radius:15px;
-  padding:24px;
-  margin-bottom:20px;
+.primary{background:var(--green);color:white}
+.primary:hover{background:#087e61}
+.secondary{background:#edf1f6;color:var(--text)}
+.danger{background:#fff0ef;color:var(--red)}
+.full{width:100%;margin-top:20px}
+.results{
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:13px;
 }
-.panel-title {
-  font-size:18px;
-  font-weight:bold;
-  margin:0 0 20px;
+.result{
+ background:#f3f6fa;
+ border-radius:11px;
+ padding:17px;
+ min-width:0;
 }
-.fields {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:18px;
+.result span{font-size:12px;color:var(--muted);line-height:1.6}
+.result strong{
+ display:block;
+ font-size:20px;
+ margin-top:10px;
+ direction:ltr;
+ text-align:right;
+ overflow-wrap:anywhere;
 }
-.field label {
-  display:block;
-  font-size:13px;
-  font-weight:bold;
-  margin-bottom:8px;
+.profit{background:#e8f7f1}
+.profit strong{color:#07845f}
+.loss{background:#fff0ef}
+.loss strong{color:var(--red)}
+.highlight{background:#eaf0fa}
+.status{
+ margin-top:17px;
+ padding:14px;
+ background:#edf5f3;
+ border-radius:9px;
+ font-size:14px;
+ font-weight:bold;
+ line-height:1.8;
 }
-.field input {
-  width:100%;
-  border:1px solid #dce4ed;
-  border-radius:9px;
-  padding:13px;
-  font-size:16px;
-  background:#fff;
-  color:var(--text);
-  outline:none;
+.status.bad{background:#fff0ef;color:var(--red)}
+.details{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:10px 20px;
 }
-.field input:focus {border-color:var(--green)}
-.hint {
-  font-size:11px;
-  color:var(--muted);
-  margin-top:6px;
-  line-height:1.5;
+.detail{
+ display:flex;
+ justify-content:space-between;
+ gap:10px;
+ padding:12px 0;
+ border-bottom:1px solid var(--border);
+ font-size:13px;
 }
-button {
-  cursor:pointer;
-  border:0;
-  border-radius:9px;
-  padding:14px 20px;
-  font-size:15px;
-  font-weight:bold;
+.detail strong{direction:ltr;text-align:left}
+.note{color:var(--muted);font-size:12px;line-height:1.9}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.history-item{
+ border:1px solid var(--border);
+ border-radius:11px;
+ padding:16px;
+ margin-top:12px;
 }
-.calculate {
-  width:100%;
-  background:var(--green);
-  color:white;
-  margin-top:22px;
+.history-top{
+ display:flex;
+ justify-content:space-between;
+ gap:10px;
+ align-items:center;
+ flex-wrap:wrap;
 }
-.calculate:hover {background:#087e61}
-.reset {
-  background:#edf1f6;
-  color:var(--text);
-  margin-top:12px;
-  width:100%;
+.history-name{font-weight:bold;font-size:15px}
+.history-date{font-size:11px;color:var(--muted)}
+.history-profit{
+ font-size:19px;
+ font-weight:bold;
+ color:var(--green);
+ margin:12px 0;
+ direction:ltr;
+ text-align:right;
 }
-.results {
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:13px;
+.history-profit.negative{color:var(--red)}
+.history-info{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:8px;
+ color:var(--muted);
+ font-size:12px;
 }
-.result {
-  background:#f3f6fa;
-  border-radius:11px;
-  padding:17px;
-  min-width:0;
+.history-buttons{display:flex;gap:8px;margin-top:13px}
+.history-buttons button{font-size:12px}
+.empty{
+ text-align:center;
+ padding:25px 10px;
+ color:var(--muted);
+ background:#f7f9fc;
+ border-radius:10px;
+ margin-top:12px;
 }
-.result span {
-  display:block;
-  font-size:12px;
-  color:var(--muted);
-  line-height:1.6;
-}
-.result strong {
-  display:block;
-  font-size:21px;
-  margin-top:11px;
-  direction:ltr;
-  text-align:right;
-  overflow-wrap:anywhere;
-}
-.profit {background:#e8f7f1}
-.profit strong {color:#07845f}
-.loss {background:#fff0ef}
-.loss strong {color:var(--red)}
-.highlight {background:#eaf0fa}
-.details {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:13px;
-}
-.detail {
-  display:flex;
-  justify-content:space-between;
-  gap:10px;
-  padding:12px 0;
-  border-bottom:1px solid var(--border);
-  font-size:13px;
-}
-.detail strong {direction:ltr;text-align:left}
-.status {
-  margin-top:18px;
-  padding:14px;
-  background:#edf5f3;
-  border-radius:9px;
-  font-size:14px;
-  font-weight:bold;
-  line-height:1.7;
-}
-.status.bad {
-  background:#fff0ef;
-  color:var(--red);
-}
-.note {
-  color:var(--muted);
-  font-size:12px;
-  line-height:1.9;
-  margin-top:18px;
-}
-footer {
-  text-align:center;
-  padding:25px;
-  color:var(--muted);
-  font-size:12px;
-}
-@media(max-width:650px) {
-  main {margin:22px auto}
-  .panel {padding:18px}
-  .fields {grid-template-columns:1fr}
-  .results {grid-template-columns:repeat(2,minmax(0,1fr))}
-  .details {grid-template-columns:1fr}
-  .result strong {font-size:17px}
-  .logo {font-size:26px}
+footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}
+@media(max-width:650px){
+ .fields{grid-template-columns:1fr}
+ .results{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .details{grid-template-columns:1fr}
+ .result strong{font-size:17px}
+ .panel{padding:17px}
+ .history-info{grid-template-columns:1fr 1fr}
 }
 </style>
 </head>
@@ -204,401 +189,551 @@ footer {
 <body>
 
 <header>
-  <div class="header-inner">
-    <h1 class="logo">رِبحي <span>| RIBHI</span></h1>
-    <p>حاسبة الأرباح الحقيقية للتجارة الإلكترونية</p>
-  </div>
+ <div class="header-inner">
+  <h1 class="logo">رِبحي <span>| RIBHI</span></h1>
+  <p>حاسبة الأرباح الحقيقية للتجارة الإلكترونية</p>
+ </div>
 </header>
 
 <main>
 
-  <section class="intro">
-    <h2>احسب أرباح تجارتك الحقيقية</h2>
-    <p>
-      أدخل بيانات المبيعات والتكاليف، واعرف ما يتبقى لك
-      بعد احتساب الإعلانات والتوصيل والطلبات المرتجعة.
-    </p>
-  </section>
+<section class="intro">
+ <h2>اعرف أرباح تجارتك الحقيقية</h2>
+ <p>احسب نتائج مبيعاتك بعد خصم جميع التكاليف والطلبات الملغاة والمرتجعة.</p>
+</section>
 
-  <section class="panel">
-    <h3 class="panel-title">01 — بيانات الطلبات</h3>
+<section class="panel">
+ <h3 class="panel-title">01 — بيانات الطلبات</h3>
+ <div class="fields">
 
-    <div class="fields">
+  <div class="field">
+   <label for="orders">إجمالي الطلبات المسجلة</label>
+   <input id="orders" type="number" min="1" value="100">
+  </div>
 
-      <div class="field">
-        <label for="orders">إجمالي الطلبات المسجلة</label>
-        <input id="orders" type="number" min="1" value="100">
-      </div>
+  <div class="field">
+   <label for="price">سعر بيع المنتج (دج)</label>
+   <input id="price" type="number" min="0" value="2500">
+  </div>
 
-      <div class="field">
-        <label for="price">سعر بيع المنتج (دج)</label>
-        <input id="price" type="number" min="0" value="2500">
-      </div>
+  <div class="field">
+   <label for="cancel">نسبة الإلغاء قبل الشحن (%)</label>
+   <input id="cancel" type="number" min="0" max="100" value="10">
+  </div>
 
-      <div class="field">
-        <label for="cancel">نسبة الإلغاء قبل الشحن (%)</label>
-        <input id="cancel" type="number" min="0" max="100" value="10">
-      </div>
+  <div class="field">
+   <label for="returns">نسبة المرتجعات من المشحون (%)</label>
+   <input id="returns" type="number" min="0" max="100" value="8">
+  </div>
 
-      <div class="field">
-        <label for="returns">نسبة المرتجعات من المشحون (%)</label>
-        <input id="returns" type="number" min="0" max="100" value="8">
-      </div>
+ </div>
+</section>
 
-    </div>
-  </section>
+<section class="panel">
+ <h3 class="panel-title">02 — تكاليف المنتج والتشغيل</h3>
+ <div class="fields">
 
-  <section class="panel">
-    <h3 class="panel-title">02 — تكاليف المنتج والتشغيل</h3>
+  <div class="field">
+   <label for="product">تكلفة شراء المنتج الواحد (دج)</label>
+   <input id="product" type="number" min="0" value="1000">
+  </div>
 
-    <div class="fields">
+  <div class="field">
+   <label for="ads">إجمالي تكلفة الإعلانات (دج)</label>
+   <input id="ads" type="number" min="0" value="15000">
+  </div>
 
-      <div class="field">
-        <label for="product">تكلفة شراء المنتج الواحد (دج)</label>
-        <input id="product" type="number" min="0" value="1000">
-      </div>
+  <div class="field">
+   <label for="delivery">تكلفة إرسال الطرد (دج)</label>
+   <input id="delivery" type="number" min="0" value="500">
+   <div class="hint">تُحسب لجميع الطرود المشحونة، حتى المرتجعة.</div>
+  </div>
 
-      <div class="field">
-        <label for="ads">إجمالي تكلفة الإعلانات (دج)</label>
-        <input id="ads" type="number" min="0" value="15000">
-      </div>
+  <div class="field">
+   <label for="returnCost">تكلفة إرجاع الطرد (دج)</label>
+   <input id="returnCost" type="number" min="0" value="300">
+  </div>
 
-      <div class="field">
-        <label for="delivery">تكلفة إرسال الطرد (دج)</label>
-        <input id="delivery" type="number" min="0" value="500">
-        <div class="hint">تُحسب على كل طرد تم شحنه، ناجحاً كان أو مرتجعاً.</div>
-      </div>
+  <div class="field">
+   <label for="packaging">تكلفة التغليف لكل طرد (دج)</label>
+   <input id="packaging" type="number" min="0" value="50">
+  </div>
 
-      <div class="field">
-        <label for="returnCost">تكلفة إرجاع الطرد (دج)</label>
-        <input id="returnCost" type="number" min="0" value="300">
-        <div class="hint">التكلفة الإضافية للإرجاع، إن كانت تُحاسب بشكل منفصل.</div>
-      </div>
+ </div>
 
-      <div class="field">
-        <label for="packaging">تكلفة التغليف لكل طرد (دج)</label>
-        <input id="packaging" type="number" min="0" value="50">
-      </div>
+ <button class="primary full" onclick="calculate()">احسب أرباحي الآن</button>
+</section>
 
-    </div>
+<section class="panel">
+ <h3 class="panel-title">03 — النتائج المالية</h3>
 
-    <button class="calculate" onclick="calculate()">
-      احسب أرباحي الآن
-    </button>
+ <div class="results">
 
-    <button class="reset" onclick="resetForm()">
-      إعادة القيم الافتراضية
-    </button>
-  </section>
+  <div class="result profit" id="profitCard">
+   <span>صافي الربح</span>
+   <strong id="profit">0 دج</strong>
+  </div>
 
-  <section class="panel">
-    <h3 class="panel-title">03 — النتائج المالية</h3>
+  <div class="result">
+   <span>هامش الربح</span>
+   <strong id="margin">0%</strong>
+  </div>
 
-    <div class="results">
+  <div class="result">
+   <span>الإعلان لكل طلب مسجل</span>
+   <strong id="cac">0 دج</strong>
+  </div>
 
-      <div class="result profit" id="profitCard">
-        <span>صافي الربح</span>
-        <strong id="profit">0 دج</strong>
-      </div>
+  <div class="result">
+   <span>الإعلان لكل طلب ناجح</span>
+   <strong id="successfulCAC">0 دج</strong>
+  </div>
 
-      <div class="result">
-        <span>هامش الربح من المبيعات</span>
-        <strong id="margin">0%</strong>
-      </div>
+  <div class="result highlight">
+   <span>سعر البيع عند نقطة التعادل</span>
+   <strong id="breakEven">0 دج</strong>
+  </div>
 
-      <div class="result">
-        <span>تكلفة الإعلان لكل طلب مسجل</span>
-        <strong id="cac">0 دج</strong>
-      </div>
+  <div class="result highlight">
+   <span>الربح المتوقع لكل 100 طلب</span>
+   <strong id="projection">0 دج</strong>
+  </div>
 
-      <div class="result">
-        <span>تكلفة الإعلان لكل طلب ناجح</span>
-        <strong id="successfulCAC">0 دج</strong>
-      </div>
+  <div class="result">
+   <span>أقصى ميزانية إعلانية دون خسارة</span>
+   <strong id="maxAds">0 دج</strong>
+  </div>
 
-      <div class="result highlight">
-        <span>سعر البيع عند نقطة التعادل</span>
-        <strong id="breakEven">0 دج</strong>
-      </div>
+  <div class="result">
+   <span>عدد الطلبات الناجحة</span>
+   <strong id="success">0</strong>
+  </div>
 
-      <div class="result highlight">
-        <span>الربح المتوقع لكل 100 طلب</span>
-        <strong id="projection">0 دج</strong>
-      </div>
+ </div>
 
-      <div class="result">
-        <span>أقصى ميزانية إعلانية قبل الخسارة</span>
-        <strong id="maxAds">0 دج</strong>
-      </div>
+ <div class="status" id="status">أدخل بياناتك لعرض النتائج.</div>
+</section>
 
-      <div class="result">
-        <span>عدد الطلبات الناجحة المتوقع</span>
-        <strong id="success">0</strong>
-      </div>
+<section class="panel">
+ <h3 class="panel-title">04 — تحليل الطلبات والتكاليف</h3>
 
-    </div>
+ <div class="details">
+  <div class="detail"><span>الطلبات الملغاة</span><strong id="cancelled">0</strong></div>
+  <div class="detail"><span>الطرود المشحونة</span><strong id="shipped">0</strong></div>
+  <div class="detail"><span>الطرود المرتجعة</span><strong id="returned">0</strong></div>
+  <div class="detail"><span>الطلبات الناجحة</span><strong id="successfulDetail">0</strong></div>
+  <div class="detail"><span>إجمالي الإيرادات</span><strong id="revenue">0 دج</strong></div>
+  <div class="detail"><span>تكلفة المنتجات</span><strong id="productExpenses">0 دج</strong></div>
+  <div class="detail"><span>تكلفة الإرسال</span><strong id="deliveryExpenses">0 دج</strong></div>
+  <div class="detail"><span>تكلفة الإرجاع</span><strong id="returnExpenses">0 دج</strong></div>
+  <div class="detail"><span>تكلفة التغليف</span><strong id="packagingExpenses">0 دج</strong></div>
+  <div class="detail"><span>تكلفة الإعلانات</span><strong id="adsExpenses">0 دج</strong></div>
+  <div class="detail"><span>إجمالي التكاليف</span><strong id="expenses">0 دج</strong></div>
+ </div>
 
-    <div class="status" id="status">
-      أدخل بياناتك لعرض النتائج.
-    </div>
-  </section>
+ <p class="note">
+  الحساب يفترض أن المنتجات المرتجعة صالحة لإعادة البيع.
+  تُحسب تكلفة شراء المنتجات الناجحة فقط. لا تشمل النتائج الضرائب
+  والأجور والمصاريف الثابتة أو قيمة المنتجات التالفة.
+ </p>
+</section>
 
-  <section class="panel">
-    <h3 class="panel-title">04 — تحليل الطلبات والتكاليف</h3>
+<section class="panel" id="historyPanel">
+ <h3 class="panel-title">05 — سجل العمليات المحفوظة</h3>
 
-    <div class="details">
-      <div class="detail">
-        <span>الطلبات الملغاة قبل الشحن</span>
-        <strong id="cancelled">0</strong>
-      </div>
+ <div class="field">
+  <label for="operationName">اسم العملية أو المنتج</label>
+  <input id="operationName" type="text" maxlength="60"
+   placeholder="مثال: حملة المنتج الأول">
+ </div>
 
-      <div class="detail">
-        <span>إجمالي الطرود المشحونة</span>
-        <strong id="shipped">0</strong>
-      </div>
+ <div class="actions">
+  <button class="primary" onclick="saveCalculation()">حفظ العملية الحالية</button>
+  <button class="secondary" onclick="exportHistory()">تصدير السجل CSV</button>
+  <button class="danger" onclick="clearHistory()">مسح جميع العمليات</button>
+ </div>
 
-      <div class="detail">
-        <span>الطلبات المرتجعة</span>
-        <strong id="returned">0</strong>
-      </div>
-
-      <div class="detail">
-        <span>الطلبات الناجحة</span>
-        <strong id="successfulDetail">0</strong>
-      </div>
-
-      <div class="detail">
-        <span>إجمالي الإيرادات</span>
-        <strong id="revenue">0 دج</strong>
-      </div>
-
-      <div class="detail">
-        <span>تكلفة المنتجات المباعة</span>
-        <strong id="productExpenses">0 دج</strong>
-      </div>
-
-      <div class="detail">
-        <span>تكلفة إرسال جميع الطرود</span>
-        <strong id="deliveryExpenses">0 دج</strong>
-      </div>
-
-      <div class="detail">
-        <span>تكلفة إرجاع الطرود</span>
-        <strong id="returnExpenses">0 دج</strong>
-      </div>
-
-      <div class="detail">
-        <span>تكلفة التغليف</span>
-        <strong id="packagingExpenses">0 دج</strong>
-      </div>
-
-      <div class="detail">
-        <span>تكلفة الإعلانات</span>
-        <strong id="adsExpenses">0 دج</strong>
-      </div>
-
-      <div class="detail">
-        <span>إجمالي التكاليف</span>
-        <strong id="expenses">0 دج</strong>
-      </div>
-    </div>
-
-    <p class="note">
-      منهجية الحساب:
-      الطلبات الملغاة قبل الشحن لا تتحمل تكلفة التوصيل.
-      جميع الطرود المشحونة تتحمل تكلفة الإرسال والتغليف.
-      الطرود المرتجعة تتحمل أيضاً تكلفة الإرجاع المدخلة.
-      تُحسب تكلفة شراء المنتج على الطلبات الناجحة فقط،
-      بافتراض أن المنتجات المرتجعة صالحة لإعادة البيع.
-      لا تشمل النتائج الضرائب أو الأجور أو المصاريف الثابتة
-      أو خسارة المنتجات التالفة، ما لم تُضف لاحقاً.
-      النتائج تقديرية وتعتمد على صحة البيانات المدخلة.
-    </p>
-  </section>
+ <div id="historyList"></div>
+ <p class="note">
+  تُحفظ البيانات محلياً في هذا المتصفح وعلى هذا الجهاز.
+  مسح بيانات المتصفح قد يؤدي إلى فقدان السجل.
+ </p>
+</section>
 
 </main>
 
-<footer>
-  رِبحي RIBHI © 2026 — قرارات تجارية مبنية على الأرقام
-</footer>
+<footer>رِبحي RIBHI © 2026 — قرارات تجارية مبنية على الأرقام</footer>
 
 <script>
 
 const defaults = {
-  orders:100,
-  price:2500,
-  product:1000,
-  ads:15000,
-  delivery:500,
-  returnCost:300,
-  packaging:50,
-  cancel:10,
-  returns:8
+ orders:100,
+ price:2500,
+ product:1000,
+ ads:15000,
+ delivery:500,
+ returnCost:300,
+ packaging:50,
+ cancel:10,
+ returns:8
 };
 
 const ids = Object.keys(defaults);
+const STORAGE_KEY = "ribhi_history_v3";
 
-function getValues() {
-  const values = {};
+let currentResults = null;
 
-  for (const id of ids) {
-    const input = document.getElementById(id);
-    values[id] = input.value.trim() === ""
-      ? NaN
-      : Number(input.value);
-  }
-
-  return values;
+function getValues(){
+ const v={};
+ ids.forEach(id=>{
+  const raw=document.getElementById(id).value.trim();
+  v[id]=raw===""?NaN:Number(raw);
+ });
+ return v;
 }
 
-function money(value) {
-  return new Intl.NumberFormat("ar-DZ", {
-    maximumFractionDigits:0
-  }).format(Math.round(value)) + " دج";
+function money(n){
+ return new Intl.NumberFormat("ar-DZ",{
+  maximumFractionDigits:0
+ }).format(Math.round(n))+" دج";
 }
 
-function number(value) {
-  return new Intl.NumberFormat("ar-DZ", {
-    maximumFractionDigits:2
-  }).format(value);
+function num(n){
+ return new Intl.NumberFormat("ar-DZ",{
+  maximumFractionDigits:2
+ }).format(n);
 }
 
-function show(id,value) {
-  document.getElementById(id).textContent = value;
+function show(id,value){
+ document.getElementById(id).textContent=value;
 }
 
-function calculate() {
-
-  const v = getValues();
-
-  const valid = ids.every(id =>
-    Number.isFinite(v[id]) && v[id] >= 0
-  );
-
-  if (!valid || v.orders <= 0 ||
-      v.cancel > 100 || v.returns > 100) {
-    alert("يرجى إدخال أرقام صحيحة. النسب يجب ألا تتجاوز 100%.");
-    return;
-  }
-
-  // 1. تحليل الطلبات
-  const cancelled = v.orders * v.cancel / 100;
-  const shipped = v.orders - cancelled;
-  const returned = shipped * v.returns / 100;
-  const successful = shipped - returned;
-
-  // 2. الإيرادات
-  const revenue = successful * v.price;
-
-  // 3. التكاليف
-  const productExpenses = successful * v.product;
-
-  // الإرسال لجميع الطرود المشحونة، حتى المرتجعة
-  const deliveryExpenses = shipped * v.delivery;
-
-  // تكلفة الإرجاع الإضافية
-  const returnExpenses = returned * v.returnCost;
-
-  // التغليف لجميع الطرود المشحونة
-  const packagingExpenses = shipped * v.packaging;
-
-  const adsExpenses = v.ads;
-
-  const expenses =
-    productExpenses +
-    deliveryExpenses +
-    returnExpenses +
-    packagingExpenses +
-    adsExpenses;
-
-  // 4. مؤشرات الربحية
-  const profit = revenue - expenses;
-
-  const margin = revenue > 0
-    ? profit / revenue * 100
-    : 0;
-
-  const cac = v.ads / v.orders;
-
-  const successfulCAC = successful > 0
-    ? v.ads / successful
-    : 0;
-
-  // سعر البيع المطلوب لتحقيق التعادل
-  const breakEven = successful > 0
-    ? expenses / successful
-    : 0;
-
-  // الربح لكل 100 طلب مسجل بنفس معدلات التحويل
-  const projection = v.orders > 0
-    ? profit / v.orders * 100
-    : 0;
-
-  // الميزانية الإعلانية القصوى قبل تسجيل خسارة
-  const maxAds = Math.max(0, revenue -
-    (productExpenses +
-     deliveryExpenses +
-     returnExpenses +
-     packagingExpenses));
-
-  // 5. عرض النتائج
-  show("profit",money(profit));
-  show("margin",number(margin) + "%");
-  show("cac",money(cac));
-  show("successfulCAC",money(successfulCAC));
-  show("breakEven",money(breakEven));
-  show("projection",money(projection));
-  show("maxAds",money(maxAds));
-  show("success",number(successful));
-
-  show("cancelled",number(cancelled));
-  show("shipped",number(shipped));
-  show("returned",number(returned));
-  show("successfulDetail",number(successful));
-
-  show("revenue",money(revenue));
-  show("productExpenses",money(productExpenses));
-  show("deliveryExpenses",money(deliveryExpenses));
-  show("returnExpenses",money(returnExpenses));
-  show("packagingExpenses",money(packagingExpenses));
-  show("adsExpenses",money(adsExpenses));
-  show("expenses",money(expenses));
-
-  // 6. حالة الربحية
-  const card = document.getElementById("profitCard");
-  const status = document.getElementById("status");
-
-  if (profit > 0) {
-    card.className = "result profit";
-    status.className = "status";
-    status.textContent =
-      "✓ تجارتك تحقق ربحاً وفق البيانات المدخلة.";
-  } else if (profit < 0) {
-    card.className = "result loss";
-    status.className = "status bad";
-    status.textContent =
-      "⚠ تجارتك تسجل خسارة. راجع سعر البيع وتكاليف التشغيل والإعلانات.";
-  } else {
-    card.className = "result";
-    status.className = "status";
-    status.textContent =
-      "أنت عند نقطة التعادل: لا ربح ولا خسارة.";
-  }
+function getHistory(){
+ try{
+  const data=JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]");
+  return Array.isArray(data)?data:[];
+ }catch(e){
+  return [];
+ }
 }
 
-function resetForm() {
-  for (const id of ids) {
-    document.getElementById(id).value = defaults[id];
-  }
-  calculate();
+function calculate(){
+
+ const v=getValues();
+
+ const valid=ids.every(id=>
+  Number.isFinite(v[id])&&v[id]>=0
+ );
+
+ if(!valid||v.orders<=0||v.cancel>100||v.returns>100){
+  alert("يرجى إدخال بيانات صحيحة. النسب يجب ألا تتجاوز 100%.");
+  return null;
+ }
+
+ const cancelled=v.orders*v.cancel/100;
+ const shipped=v.orders-cancelled;
+ const returned=shipped*v.returns/100;
+ const successful=shipped-returned;
+
+ const revenue=successful*v.price;
+ const productExpenses=successful*v.product;
+ const deliveryExpenses=shipped*v.delivery;
+ const returnExpenses=returned*v.returnCost;
+ const packagingExpenses=shipped*v.packaging;
+ const adsExpenses=v.ads;
+
+ const expenses=
+  productExpenses+
+  deliveryExpenses+
+  returnExpenses+
+  packagingExpenses+
+  adsExpenses;
+
+ const profit=revenue-expenses;
+ const margin=revenue>0?profit/revenue*100:0;
+ const cac=v.ads/v.orders;
+ const successfulCAC=successful>0?v.ads/successful:0;
+
+ const breakEven=successful>0?expenses/successful:0;
+
+ const projection=profit/v.orders*100;
+
+ const maxAds=Math.max(0,revenue-
+  (productExpenses+
+   deliveryExpenses+
+   returnExpenses+
+   packagingExpenses));
+
+ const result={
+  inputs:v,
+  cancelled,
+  shipped,
+  returned,
+  successful,
+  revenue,
+  productExpenses,
+  deliveryExpenses,
+  returnExpenses,
+  packagingExpenses,
+  adsExpenses,
+  expenses,
+  profit,
+  margin,
+  cac,
+  successfulCAC,
+  breakEven,
+  projection,
+  maxAds
+ };
+
+ currentResults=result;
+
+ show("profit",money(profit));
+ show("margin",num(margin)+"%");
+ show("cac",money(cac));
+ show("successfulCAC",money(successfulCAC));
+ show("breakEven",money(breakEven));
+ show("projection",money(projection));
+ show("maxAds",money(maxAds));
+ show("success",num(successful));
+
+ show("cancelled",num(cancelled));
+ show("shipped",num(shipped));
+ show("returned",num(returned));
+ show("successfulDetail",num(successful));
+
+ show("revenue",money(revenue));
+ show("productExpenses",money(productExpenses));
+ show("deliveryExpenses",money(deliveryExpenses));
+ show("returnExpenses",money(returnExpenses));
+ show("packagingExpenses",money(packagingExpenses));
+ show("adsExpenses",money(adsExpenses));
+ show("expenses",money(expenses));
+
+ const card=document.getElementById("profitCard");
+ const status=document.getElementById("status");
+
+ if(profit>0){
+  card.className="result profit";
+  status.className="status";
+  status.textContent="✓ تجارتك تحقق ربحاً وفق البيانات المدخلة.";
+ }else if(profit<0){
+  card.className="result loss";
+  status.className="status bad";
+  status.textContent="⚠ تجارتك تسجل خسارة. راجع أسعارك وتكاليفك.";
+ }else{
+  card.className="result";
+  status.className="status";
+  status.textContent="أنت عند نقطة التعادل.";
+ }
+
+ return result;
 }
 
-// تحديث الحسابات عند تغيير أي قيمة
-ids.forEach(id => {
-  document.getElementById(id).addEventListener("input",calculate);
+function saveCalculation(){
+
+ const result=calculate();
+ if(!result)return;
+
+ const name=document.getElementById("operationName").value.trim();
+
+ if(!name){
+  alert("اكتب اسم المنتج أو العملية قبل الحفظ.");
+  document.getElementById("operationName").focus();
+  return;
+ }
+
+ const history=getHistory();
+
+ const record={
+  id:Date.now().toString(),
+  name:name,
+  date:new Date().toISOString(),
+  ...result
+ };
+
+ history.unshift(record);
+
+ try{
+  localStorage.setItem(STORAGE_KEY,JSON.stringify(history));
+  document.getElementById("operationName").value="";
+  renderHistory();
+  alert("تم حفظ العملية بنجاح.");
+ }catch(e){
+  alert("تعذر الحفظ. قد تكون مساحة التخزين ممتلئة.");
+ }
+}
+
+function renderHistory(){
+
+ const history=getHistory();
+ const container=document.getElementById("historyList");
+
+ if(history.length===0){
+  container.innerHTML='<div class="empty">لا توجد عمليات محفوظة حتى الآن.</div>';
+  return;
+ }
+
+ container.innerHTML="";
+
+ history.forEach(item=>{
+
+  const date=new Date(item.date);
+  const dateText=isNaN(date.getTime())?"":date.toLocaleString("ar-DZ");
+
+  const article=document.createElement("article");
+  article.className="history-item";
+
+  const top=document.createElement("div");
+  top.className="history-top";
+
+  const name=document.createElement("span");
+  name.className="history-name";
+  name.textContent=item.name;
+
+  const dateSpan=document.createElement("span");
+  dateSpan.className="history-date";
+  dateSpan.textContent=dateText;
+
+  top.append(name,dateSpan);
+
+  const profit=document.createElement("div");
+  profit.className="history-profit"+(item.profit<0?" negative":"");
+  profit.textContent="صافي الربح: "+money(item.profit);
+
+  const info=document.createElement("div");
+  info.className="history-info";
+
+  const details=[
+   "الطلبات: "+num(item.inputs.orders),
+   "الناجحة: "+num(item.successful),
+   "المرتجعة: "+num(item.returned),
+   "الإيرادات: "+money(item.revenue),
+   "التكاليف: "+money(item.expenses),
+   "الهامش: "+num(item.margin)+"%"
+  ];
+
+  details.forEach(t=>{
+   const span=document.createElement("span");
+   span.textContent=t;
+   info.appendChild(span);
+  });
+
+  const actions=document.createElement("div");
+  actions.className="history-buttons";
+
+  const restore=document.createElement("button");
+  restore.className="secondary";
+  restore.textContent="استعادة الحساب";
+  restore.onclick=()=>restoreCalculation(item.id);
+
+  const remove=document.createElement("button");
+  remove.className="danger";
+  remove.textContent="حذف";
+  remove.onclick=()=>deleteCalculation(item.id);
+
+  actions.append(restore,remove);
+
+  article.append(top,profit,info,actions);
+  container.appendChild(article);
+ });
+}
+
+function restoreCalculation(id){
+
+ const item=getHistory().find(x=>x.id===id);
+ if(!item)return;
+
+ ids.forEach(key=>{
+  document.getElementById(key).value=item.inputs[key];
+ });
+
+ calculate();
+
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function deleteCalculation(id){
+
+ if(!confirm("هل تريد حذف هذه العملية؟"))return;
+
+ const history=getHistory().filter(x=>x.id!==id);
+ localStorage.setItem(STORAGE_KEY,JSON.stringify(history));
+ renderHistory();
+}
+
+function clearHistory(){
+
+ if(!confirm("سيتم حذف جميع العمليات المحفوظة. هل أنت متأكد؟"))return;
+
+ localStorage.removeItem(STORAGE_KEY);
+ renderHistory();
+}
+
+function resetForm(){
+
+ ids.forEach(id=>{
+  document.getElementById(id).value=defaults[id];
+ });
+
+ calculate();
+}
+
+function exportHistory(){
+
+ const history=getHistory();
+
+ if(history.length===0){
+  alert("لا توجد عمليات لتصديرها.");
+  return;
+ }
+
+ const headers=[
+  "اسم العملية",
+  "التاريخ",
+  "الطلبات",
+  "الطلبات الناجحة",
+  "الطلبات المرتجعة",
+  "الإيرادات",
+  "التكاليف",
+  "صافي الربح",
+  "هامش الربح"
+ ];
+
+ const rows=history.map(x=>[
+  x.name,
+  x.date,
+  x.inputs.orders,
+  x.successful,
+  x.returned,
+  x.revenue,
+  x.expenses,
+  x.profit,
+  x.margin
+ ]);
+
+ const csv=[headers,...rows].map(row=>
+  row.map(value=>'"'+String(value??"").replace(/"/g,'""')+'"').join(",")
+ ).join("\r\n");
+
+ const blob=new Blob(["\uFEFF"+csv],{
+  type:"text/csv;charset=utf-8;"
+ });
+
+ const url=URL.createObjectURL(blob);
+ const link=document.createElement("a");
+ link.href=url;
+ link.download="RIBHI-history.csv";
+ link.click();
+ URL.revokeObjectURL(url);
+}
+
+ids.forEach(id=>{
+ document.getElementById(id).addEventListener("input",calculate);
 });
 
 calculate();
+renderHistory();
 
 </script>
 </body>
