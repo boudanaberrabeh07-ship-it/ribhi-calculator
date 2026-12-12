@@ -190,6 +190,12 @@ footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}\n
  .panel{padding:17px}
  .history-info{grid-template-columns:1fr 1fr}
 }
+
+.license-status{margin-top:15px;padding:13px;border-radius:9px;background:#edf5f3;color:var(--text);font-size:13px;line-height:1.8}
+.license-status.error{background:#fff0ef;color:var(--red)}
+#licenseKeyInput{text-transform:uppercase;letter-spacing:.4px}
+#activateLicenseButton:disabled{opacity:.65;cursor:wait}
+#protectedApp[hidden],#licenseGate[hidden],#buyFullVersion[hidden]{display:none!important}
 </style>
 </head>
 
@@ -207,10 +213,43 @@ footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}\n
 <section class="intro">
  <h2>اعرف أرباح تجارتك الحقيقية</h2>
  <p>احسب نتائج مبيعاتك بعد خصم جميع التكاليف والطلبات الملغاة والمرتجعة.</p>
- <div class="actions"><a class="secondary" href="#historyPanel" style="display:inline-block;text-decoration:none;padding:12px 17px;border-radius:9px;font-size:14px;font-weight:bold;color:var(--text)">انتقل مباشرة إلى حفظ العملية والسجل ↓</a></div>
- <p class="note">بعد إدخال بياناتك، ستجد أسفل الصفحة خانة اسم العملية وزر «حفظ العملية الحالية».</p>
+ <div class="actions"><a class="secondary" href="#licenseGate" style="display:inline-block;text-decoration:none;padding:12px 17px;border-radius:9px;font-size:14px;font-weight:bold;color:var(--text)">انتقل إلى تفعيل النسخة الكاملة ↓</a></div>
+ <p class="note">الحاسبة مدفوعة بالكامل. اشترِ النسخة الكاملة ثم أدخل رمز التفعيل لفتح جميع الأدوات.</p>
 </section>
 
+
+<section class="panel" id="licenseGate">
+ <h3 class="panel-title">تفعيل النسخة الكاملة من رِبحي</h3>
+ <p class="note">الحاسبة وجميع أدوات رِبحي متاحة بعد شراء النسخة الكاملة وإدخال رمز التفعيل الصحيح.</p>
+ <div class="field">
+  <label for="licenseKeyInput">رمز التفعيل</label>
+  <input id="licenseKeyInput" type="text" placeholder="أدخل رمز التفعيل الذي استلمته" autocomplete="off" autocapitalize="characters" spellcheck="false">
+ </div>
+ <div class="actions">
+  <button class="primary" id="activateLicenseButton" type="button" onclick="activateRibhiLicense()">تفعيل النسخة</button>
+  <a class="secondary" href="#buyFullVersion" style="display:inline-block;text-decoration:none;padding:12px 17px;border-radius:9px;font-size:14px;font-weight:bold;color:var(--text)">شراء النسخة الكاملة</a>
+ </div>
+ <div class="license-status" id="licenseStatus" role="status" aria-live="polite">أدخل رمز التفعيل بعد إتمام الدفع واستلامه عبر واتساب.</div>
+</section>
+<section class="panel" id="buyFullVersion">
+ <h3 class="panel-title">06 — شراء النسخة الكاملة</h3>
+ <div class="result highlight" style="margin-bottom:14px">
+  <span>سعر النسخة الكاملة — دفعة واحدة</span>
+  <strong>2,000 دج</strong>
+ </div>
+ <p class="note">لشراء النسخة الكاملة، حوّل المبلغ عبر بريدي موب إلى بيانات الحساب التالية. لا يتم التفعيل تلقائياً؛ نتحقق من وصول التحويل أولاً ثم نرسل لك تعليمات التفعيل.</p>
+ <div class="payment-box">
+  <div class="payment-row"><span>اسم صاحب الحساب</span><span class="payment-value">Boudanaberrabeh</span></div>
+  <div class="payment-row"><span>رقم حساب CCP</span><span class="payment-value">00799999001958984367</span></div>
+  <div class="payment-row"><span>المبلغ المطلوب</span><span class="payment-value">2,000 DZD</span></div>
+  <div class="payment-actions">
+   <button class="secondary" type="button" onclick="copyPaymentDetails()">نسخ بيانات الدفع</button>
+   <a class="primary" href="https://wa.me/213676173035?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D9%85%D9%86%20%D8%B1%D9%90%D8%A8%D8%AD%D9%8A%20RIBHI.%20%D8%B3%D8%A3%D8%B1%D8%B3%D9%84%20%D8%A5%D8%AB%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84." target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;padding:12px 17px;border-radius:9px;font-size:14px;font-weight:bold;color:white;background:var(--green)">إرسال إثبات الدفع عبر واتساب</a>
+  </div>
+ </div>
+ <p class="payment-small">مهم: لا ترسل الرقم السري أو رمز OTP. أرسل فقط مرجع التحويل وإثبات العملية بعد تنفيذ الدفع. احتفظ بإيصالك إلى حين تأكيد الاستلام.</p>
+</section>
+<div id="protectedApp" hidden>
 <section class="panel">
  <h3 class="panel-title">01 — بيانات الطلبات</h3>
  <div class="fields">
@@ -348,25 +387,8 @@ footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}\n
 </section>
 
 
-<section class="panel" id="buyFullVersion">
- <h3 class="panel-title">06 — شراء النسخة الكاملة</h3>
- <div class="result highlight" style="margin-bottom:14px">
-  <span>سعر النسخة الكاملة — دفعة واحدة</span>
-  <strong>2,000 دج</strong>
- </div>
- <p class="note">لشراء النسخة الكاملة، حوّل المبلغ عبر بريدي موب إلى بيانات الحساب التالية. لا يتم التفعيل تلقائياً؛ نتحقق من وصول التحويل أولاً ثم نرسل لك تعليمات التفعيل.</p>
- <div class="payment-box">
-  <div class="payment-row"><span>اسم صاحب الحساب</span><span class="payment-value">Boudanaberrabeh</span></div>
-  <div class="payment-row"><span>رقم حساب CCP</span><span class="payment-value">00799999001958984367</span></div>
-  <div class="payment-row"><span>المبلغ المطلوب</span><span class="payment-value">2,000 DZD</span></div>
-  <div class="payment-actions">
-   <button class="secondary" type="button" onclick="copyPaymentDetails()">نسخ بيانات الدفع</button>
-   <a class="primary" href="https://wa.me/213676173035?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D9%85%D9%86%20%D8%B1%D9%90%D8%A8%D8%AD%D9%8A%20RIBHI.%20%D8%B3%D8%A3%D8%B1%D8%B3%D9%84%20%D8%A5%D8%AB%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84." target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;padding:12px 17px;border-radius:9px;font-size:14px;font-weight:bold;color:white;background:var(--green)">إرسال إثبات الدفع عبر واتساب</a>
-  </div>
- </div>
- <p class="payment-small">مهم: لا ترسل الرقم السري أو رمز OTP. أرسل فقط مرجع التحويل وإثبات العملية بعد تنفيذ الدفع. احتفظ بإيصالك إلى حين تأكيد الاستلام.</p>
-</section>
-\n<section class="panel" id="historyPanel">
+
+<section class="panel" id="historyPanel">
  <h3 class="panel-title">05 — سجل العمليات المحفوظة</h3>
 
  <div class="field">
@@ -387,6 +409,8 @@ footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}\n
   مسح بيانات المتصفح قد يؤدي إلى فقدان السجل.
  </p>
 </section>
+
+</div>
 
 </main>
 
@@ -766,12 +790,158 @@ function exportHistory(){
  URL.revokeObjectURL(url);
 }
 
+
+/********************************************************
+ * RIBHI LICENSE ACTIVATION
+ * Payment confirmation remains manual through CCP.
+ ********************************************************/
+
+const RIBHI_LICENSE_API = "https://script.google.com/macros/s/AKfycbx7-HvgkflOdcN0SX06CYoKxitt7-A2B62i9eCif_QAIS70h6b1oOWH_XEuZL67DBMTHA/exec";
+const RIBHI_LICENSE_STORAGE = "ribhi_full_license_v1";
+
+function verifyRibhiKeyOnline(key){
+ return new Promise((resolve,reject)=>{
+  const callbackName = "ribhiLicenseCallback_" +
+    Date.now() + "_" + Math.floor(Math.random()*100000);
+
+  const script = document.createElement("script");
+  let finished = false;
+
+  const cleanup = ()=>{
+   if(finished)return;
+   finished = true;
+   clearTimeout(timer);
+   delete window[callbackName];
+   if(script.parentNode)script.parentNode.removeChild(script);
+  };
+
+  const timer = setTimeout(()=>{
+   cleanup();
+   reject(new Error("انتهت مهلة الاتصال بخدمة التفعيل."));
+  },12000);
+
+  window[callbackName] = data=>{
+   cleanup();
+   resolve(data);
+  };
+
+  script.onerror = ()=>{
+   cleanup();
+   reject(new Error("تعذر الاتصال بخدمة التفعيل."));
+  };
+
+  const params = new URLSearchParams({
+   action:"verify",
+   key:key,
+   callback:callbackName,
+   t:String(Date.now())
+  });
+
+  script.src = RIBHI_LICENSE_API + "?" + params.toString();
+  document.body.appendChild(script);
+ });
+}
+
+function setLicenseMessage(message,isError){
+ const status = document.getElementById("licenseStatus");
+ if(!status)return;
+ status.textContent = message;
+ status.className = "license-status" + (isError ? " error" : "");
+}
+
+function unlockRibhiApp(){
+ const app = document.getElementById("protectedApp");
+ const gate = document.getElementById("licenseGate");
+ const payment = document.getElementById("buyFullVersion");
+
+ if(app)app.hidden = false;
+ if(gate)gate.hidden = true;
+ if(payment)payment.hidden = true;
+
+ calculate();
+ renderHistory();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+async function activateRibhiLicense(){
+ const input = document.getElementById("licenseKeyInput");
+ const button = document.getElementById("activateLicenseButton");
+ const key = String(input.value || "").trim().toUpperCase();
+
+ if(!key){
+  setLicenseMessage("أدخل رمز التفعيل أولاً.",true);
+  input.focus();
+  return;
+ }
+
+ button.disabled = true;
+ button.textContent = "جارٍ التحقق...";
+ setLicenseMessage("نتحقق من الرمز عبر خادم التراخيص...");
+
+ try{
+  const result = await verifyRibhiKeyOnline(key);
+
+  if(result && result.success && result.active){
+   localStorage.setItem(RIBHI_LICENSE_STORAGE,key);
+   setLicenseMessage("تم التحقق بنجاح. مرحباً بك في النسخة الكاملة.");
+   unlockRibhiApp();
+  }else{
+   localStorage.removeItem(RIBHI_LICENSE_STORAGE);
+   setLicenseMessage(
+    result && result.message
+      ? result.message
+      : "رمز التفعيل غير صحيح أو غير نشط.",
+    true
+   );
+  }
+ }catch(error){
+  setLicenseMessage(
+   error.message + " تحقق من اتصال الإنترنت وحاول مجدداً.",
+   true
+  );
+ }finally{
+  button.disabled = false;
+  button.textContent = "تفعيل النسخة";
+ }
+}
+
+async function checkSavedRibhiLicense(){
+ const savedKey = localStorage.getItem(RIBHI_LICENSE_STORAGE);
+
+ if(!savedKey){
+  return;
+ }
+
+ setLicenseMessage("جارٍ التحقق من صلاحية ترخيص هذا الجهاز...");
+
+ try{
+  const result = await verifyRibhiKeyOnline(savedKey);
+
+  if(result && result.success && result.active){
+   unlockRibhiApp();
+  }else{
+   localStorage.removeItem(RIBHI_LICENSE_STORAGE);
+   setLicenseMessage("هذا الترخيص لم يعد فعالاً. أدخل رمزاً صالحاً.",true);
+  }
+ }catch(error){
+  setLicenseMessage(
+   "تعذر الاتصال بخادم التراخيص. أعد تحميل الصفحة أو تحقق من الإنترنت.",
+   true
+  );
+ }
+}
+
+document.getElementById("licenseKeyInput").addEventListener("keydown",event=>{
+ if(event.key === "Enter")activateRibhiLicense();
+});
+
 ids.forEach(id=>{
  document.getElementById(id).addEventListener("input",calculate);
 });
 
 calculate();
 renderHistory();
+checkSavedRibhiLicense();
 
 </script>
 </body>
