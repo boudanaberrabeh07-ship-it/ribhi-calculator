@@ -35,7 +35,14 @@
  <div class="tabs"><button class="btn tab active" data-tab="radar" onclick="showTab('radar',this)">رادار السوق</button><button class="btn tab" data-tab="discover" onclick="showTab('discover',this)">الفرص المقترحة</button><button class="btn tab" data-tab="analyze" onclick="showTab('analyze',this)">تحليل منتج</button><button class="btn tab" data-tab="saved" onclick="showTab('saved',this)">قائمتي المحفوظة</button><button class="btn tab" data-tab="roadmap" onclick="showTab('roadmap',this)">خطوات التنفيذ</button></div>
 <section id="radar" class="tabcontent">
  <div class="notice"><b>شفافية البيانات:</b> لا توجد قاعدة عامة تعرض مبيعات جميع المتاجر الجزائرية. يجمع الرادار إشارات علنية لاكتشاف الفرص؛ عدد الإعلانات أو العروض لا يساوي عدد المبيعات.</div>
- <div class="panel"><h3>مصادر اكتشاف المنتجات</h3><p class="small">افتح المصدر وابحث عن فئة أو منتج، ثم سجّل ما رصدته في سجل الرادار. مؤشرات البحث والتفاعل والعروض ليست مبيعات مؤكدة.</p>
+ <div class="panel" id="autoRadar">
+ <div class="actions-row" style="justify-content:space-between;align-items:center;margin-top:0"><h3 style="margin:0">الاكتشاف التلقائي للمنتجات</h3><button id="autoRefresh" class="btn dark" type="button">تحديث الآن</button></div>
+ <p class="small">يرصد النظام تلقائياً اتجاهات البحث في الجزائر، ويعرض الكلمات الرائجة مع تصنيف أولي للفئات. تُحدّث قاعدة البيانات آلياً كل 6 ساعات عبر مهمة مجدولة.</p>
+ <div class="stats"><div class="stat"><b id="autoStatus">جارٍ التحميل…</b><span>حالة الاتصال</span></div><div class="stat"><b id="autoCount">—</b><span>إشارات مرصودة</span></div><div class="stat"><b id="autoUpdated">—</b><span>آخر تحديث</span></div></div>
+ <div id="autoMessage" class="small">يتم تحميل آخر بيانات السوق المنشورة.</div><div id="autoProducts" class="grid"></div>
+ <p class="small">مهم: مؤشرات Google Trends تقيس الاهتمام بالبحث، ولا تكشف مبيعات فعلية أو عدد الطلبات. لذلك لا تعرض الأداة هذه النتائج على أنها منتجات الأكثر مبيعاً.</p>
+ </div>
+<div class="panel"><h3>مصادر اكتشاف المنتجات</h3><p class="small">افتح المصدر وابحث عن فئة أو منتج، ثم سجّل ما رصدته في سجل الرادار. مؤشرات البحث والتفاعل والعروض ليست مبيعات مؤكدة.</p>
  <div class="grid">
  <article class="product"><div class="source-logo"><img src="https://cdn.simpleicons.org/googletrends" alt="Google Trends" loading="lazy"></div><h4>Google Trends</h4><p>راقب تطور الاهتمام بالكلمات والفئات في الجزائر. المؤشر نسبي وليس عدد عمليات البحث.</p><a class="btn secondary" target="_blank" rel="noopener" href="https://trends.google.com/trends/explore?geo=DZ">فتح اتجاهات البحث</a></article>
  <article class="product"><div class="source-logo"><img src="https://cdn.simpleicons.org/meta" alt="Meta" loading="lazy"></div><h4>Meta Ad Library</h4><p>اكتشف المنتجات المعلن عنها ورسائل المنافسين. الإعلان النشط لا يثبت تحقيق المبيعات.</p><a class="btn secondary" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=ALL&country=DZ">فتح مكتبة الإعلانات</a></article>
@@ -135,5 +142,6 @@ function unlock(){document.getElementById('gate').classList.add('hidden');docume
 function renderChecklist(){let items=['تحققت من وجود طلب حقيقي عبر البحث والتعليقات والأسئلة.','قارنت خمسة منافسين وسجلت الأسعار والعروض.','حصلت على سعر مورد واضح وعينة لفحص الجودة.','حسبت تكلفة التوصيل والمرتجعات والإعلان.','تأكدت من القيود القانونية ومتطلبات السلامة للمنتج.','حددت كمية اختبار صغيرة وميزانية لا أتجاوزها.'];document.getElementById('checklist').innerHTML=items.map((x,i)=>`<label style="display:block;padding:9px;border-bottom:1px solid #edf0f4;font-size:13px"><input type="checkbox"> ${x}</label>`).join('')}
 if(localStorage.getItem(LICENSE)==='active')unlock();
 </script>
+<script src="./market-radar.js"></script>
 </body>
 </html>
