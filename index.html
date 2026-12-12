@@ -174,7 +174,14 @@ button{
  border-radius:10px;
  margin-top:12px;
 }
-footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}
+footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}\n
+.payment-box{background:#f5f8fc;border:1px solid var(--border);border-radius:12px;padding:18px;margin-top:14px}
+.payment-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.payment-row:last-child{border-bottom:0}
+.payment-value{font-weight:bold;direction:ltr;text-align:left;overflow-wrap:anywhere}
+.payment-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.payment-small{font-size:12px;color:var(--muted);line-height:1.9}
+
 @media(max-width:650px){
  .fields{grid-template-columns:1fr}
  .results{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -340,7 +347,26 @@ footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}
  </p>
 </section>
 
-<section class="panel" id="historyPanel">
+
+<section class="panel" id="buyFullVersion">
+ <h3 class="panel-title">06 — شراء النسخة الكاملة</h3>
+ <div class="result highlight" style="margin-bottom:14px">
+  <span>سعر النسخة الكاملة — دفعة واحدة</span>
+  <strong>2,000 دج</strong>
+ </div>
+ <p class="note">لشراء النسخة الكاملة، حوّل المبلغ عبر بريدي موب إلى بيانات الحساب التالية. لا يتم التفعيل تلقائياً؛ نتحقق من وصول التحويل أولاً ثم نرسل لك تعليمات التفعيل.</p>
+ <div class="payment-box">
+  <div class="payment-row"><span>اسم صاحب الحساب</span><span class="payment-value">Boudanaberrabeh</span></div>
+  <div class="payment-row"><span>رقم حساب CCP</span><span class="payment-value">00799999001958984367</span></div>
+  <div class="payment-row"><span>المبلغ المطلوب</span><span class="payment-value">2,000 DZD</span></div>
+  <div class="payment-actions">
+   <button class="secondary" type="button" onclick="copyPaymentDetails()">نسخ بيانات الدفع</button>
+   <a class="primary" href="https://wa.me/213676173035?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D9%85%D9%86%20%D8%B1%D9%90%D8%A8%D8%AD%D9%8A%20RIBHI.%20%D8%B3%D8%A3%D8%B1%D8%B3%D9%84%20%D8%A5%D8%AB%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84." target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;padding:12px 17px;border-radius:9px;font-size:14px;font-weight:bold;color:white;background:var(--green)">إرسال إثبات الدفع عبر واتساب</a>
+  </div>
+ </div>
+ <p class="payment-small">مهم: لا ترسل الرقم السري أو رمز OTP. أرسل فقط مرجع التحويل وإثبات العملية بعد تنفيذ الدفع. احتفظ بإيصالك إلى حين تأكيد الاستلام.</p>
+</section>
+\n<section class="panel" id="historyPanel">
  <h3 class="panel-title">05 — سجل العمليات المحفوظة</h3>
 
  <div class="field">
@@ -670,6 +696,16 @@ function clearHistory(){
 
  localStorage.removeItem(STORAGE_KEY);
  renderHistory();
+}
+
+
+function copyPaymentDetails(){
+ const details="رِبحي RIBHI - النسخة الكاملة\\nالمبلغ: 2000 دج\\nاسم صاحب الحساب: Boudanaberrabeh\\nرقم CCP: 00799999001958984367";
+ if(navigator.clipboard && navigator.clipboard.writeText){
+  navigator.clipboard.writeText(details).then(()=>alert("تم نسخ بيانات الدفع.")).catch(()=>alert(details));
+ }else{
+  alert(details);
+ }
 }
 
 function resetForm(){
