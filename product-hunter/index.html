@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10243e">
+<meta name="description" content="صائد المنتجات - أداة بحث وتقييم فرص المنتجات في التجارة الإلكترونية الجزائرية">
+<title>صائد المنتجات | PRODUCT HUNTER</title>
+<style>
+:root{--navy:#10243e;--navy2:#183858;--gold:#d6a84f;--bg:#f3f6fa;--white:#fff;--text:#192b42;--muted:#718096;--border:#e2e8f0;--green:#11866a;--red:#c94c4c;--amber:#b7791f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Tahoma,sans-serif}header{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;padding:25px 5%;border-bottom:4px solid var(--gold)}.wrap{max-width:1180px;margin:auto}.brand{display:flex;align-items:center;gap:13px}.mark{width:48px;height:48px;border:1px solid #d6a84f;border-radius:13px;display:grid;place-items:center;color:var(--gold);font-size:25px;font-weight:900}.brand h1{font-size:25px;margin:0}.brand h1 span{color:var(--gold)}header p{margin:8px 0 0;color:#cbd5e1;font-size:14px;line-height:1.7}.topline{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.tag{font-size:12px;color:#f6d995;border:1px solid #806c45;padding:7px 11px;border-radius:30px}main{max-width:1180px;margin:26px auto;padding:0 16px}.intro{margin:0 0 20px}.intro h2{margin:0 0 7px;font-size:24px}.intro p{color:var(--muted);line-height:1.8;margin:0}.notice{background:#fff8e8;border:1px solid #f0d9a6;color:#76551b;border-radius:12px;padding:13px 15px;font-size:13px;line-height:1.8;margin:16px 0 20px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tab{background:#e8edf4;color:#34465c}.tab.active{background:var(--navy);color:#fff}.panel{background:#fff;border:1px solid var(--border);border-radius:15px;padding:20px;margin-bottom:18px;box-shadow:0 4px 16px #10243e08}.panel h3{margin:0 0 14px;font-size:18px}.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}.field label{display:block;font-size:13px;font-weight:bold;margin-bottom:7px}.field input,.field select{width:100%;padding:12px;border:1px solid #d7e0ea;border-radius:9px;background:white;font-size:14px;color:var(--text)}.field input:focus,.field select:focus{outline:2px solid #d6a84f55;border-color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.product{border:1px solid var(--border);border-radius:13px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:10px}.product h4{font-size:17px;margin:0}.meta{display:flex;gap:7px;flex-wrap:wrap}.pill{font-size:11px;background:#eef2f7;color:#4b5d73;border-radius:20px;padding:5px 8px}.score{font-size:25px;font-weight:800;color:var(--green)}.score small{font-size:11px;color:var(--muted);font-weight:normal}.product p{font-size:13px;line-height:1.7;color:#596b80;margin:0}.product .actions{display:flex;gap:8px;margin-top:auto}.product button{flex:1}.btn{border:0;border-radius:9px;padding:11px 13px;font-weight:bold;cursor:pointer;font-size:13px}.primary{background:var(--green);color:#fff}.secondary{background:#edf2f7;color:#263b53}.dark{background:var(--navy);color:#fff}.gold{background:var(--gold);color:#18283c}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}.stat{background:#f6f8fb;border-radius:11px;padding:13px}.stat b{display:block;font-size:20px;margin-bottom:4px}.stat span{font-size:12px;color:var(--muted)}.formgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.actions-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.result{border:1px solid var(--border);border-radius:13px;padding:17px;margin-top:16px;background:#fbfcfe}.result h4{margin:0 0 12px}.resultline{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #edf0f4;font-size:13px}.resultline:last-child{border:0}.good{color:var(--green)}.bad{color:var(--red)}.muted{color:var(--muted)}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.step{padding:13px;background:#f5f7fa;border-radius:10px;border-top:3px solid var(--gold)}.step b{display:block;font-size:13px;margin-bottom:6px}.step span{font-size:12px;line-height:1.6;color:var(--muted)}.hidden{display:none!important}.small{font-size:12px;line-height:1.7;color:var(--muted)}footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}.gate{max-width:650px;margin:35px auto}.gate .price{font-size:32px;font-weight:900;color:var(--gold)}.gate ul{line-height:2.1;color:#52647a;font-size:14px}.copyrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#f4f6f9;padding:12px;border-radius:10px;margin:10px 0}.copyrow strong{direction:ltr;unicode-bidi:plaintext}.gate input{width:100%;padding:13px;border:1px solid var(--border);border-radius:9px;margin:8px 0 12px;font-size:16px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.formgrid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.grid,.filters,.formgrid,.stats{grid-template-columns:1fr}.brand h1{font-size:21px}.intro h2{font-size:21px}.panel{padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="topline"><div class="brand"><div class="mark">PH</div><div><h1>صائد المنتجات <span>| PRODUCT HUNTER</span></h1><p>اكتشف فرص المنتجات، اختبر الأرقام، واتخذ قرارك قبل إطلاق الإعلان.</p></div></div><div class="tag">السوق الجزائري · الدفع عند الاستلام</div></div></div></header>
+<main>
+<section id="gate" class="gate panel">
+ <div class="intro"><h2>افتح النسخة الكاملة</h2><p>أداة بحث وتقييم أولي لفرص المنتجات في التجارة الإلكترونية الجزائرية.</p></div>
+ <div class="price">2,000 دج <span class="small">دفعة واحدة</span></div>
+ <ul><li>قائمة فرص أولية قابلة للفرز والتقييم.</li><li>تحليل تكلفة المنتج والربح بعد التوصيل والمرتجعات والإعلانات.</li><li>خطة تنفيذ من التحقق من الطلب إلى اختبار الإعلان.</li><li>حفظ المنتجات والنتائج على جهازك.</li></ul>
+ <h3>الدفع عبر بريدي موب / CCP</h3>
+ <div class="copyrow"><span>رقم CCP:</span><strong id="ccp">00799999001958984367</strong><button class="btn secondary" onclick="copyText('00799999001958984367')">نسخ</button></div>
+ <div class="copyrow"><span>صاحب الحساب:</span><strong>Boudanaberrabeh</strong></div>
+ <p class="small">بعد التحويل، أرسل صورة إثبات الدفع عبر واتساب، ثم أدخل رمز التفعيل الذي يصلك.</p>
+ <a class="btn primary" style="display:inline-block;text-decoration:none" target="_blank" href="https://wa.me/213676173035?text=السلام%20عليكم،%20أريد%20تفعيل%20صائد%20المنتجات%20بعد%20تحويل%202000%20دج.">إرسال إثبات الدفع عبر واتساب</a>
+ <hr style="border:0;border-top:1px solid #e5eaf0;margin:20px 0">
+ <label class="field"><b>رمز التفعيل</b></label><input id="licenseInput" placeholder="أدخل رمز التفعيل">
+ <button class="btn dark" onclick="activate()">تفعيل الأداة</button><p id="gateMsg" class="small"></p>
+ <p class="small">ملاحظة: التفعيل الحالي برمز موحد، ويمكن مشاركته بين المستخدمين. لا يُعد نظام ترخيص فردياً.</p>
+</section>
+<div id="app" class="hidden">
+ <section class="intro"><h2>لوحة اكتشاف فرص المنتجات</h2><p>ابدأ بالفرص المقترحة، ثم أدخل أسعار المورد والتوصيل والإعلان لتحصل على قرار مبني على أرقامك.</p></section>
+ <div class="notice"><b>شفافية البيانات:</b> المنتجات ودرجات الطلب والمنافسة في هذه النسخة هي فرضيات بحث أولية وليست إحصاءات مبيعات مباشرة أو ترتيباً مثبتاً للسوق. تحقّق من الطلب والمورد والمنافسين قبل شراء المخزون. التقييم يتغير عند إدخال بياناتك.</div>
+ <div class="tabs"><button class="btn tab active" data-tab="discover" onclick="showTab('discover',this)">اكتشاف المنتجات</button><button class="btn tab" data-tab="analyze" onclick="showTab('analyze',this)">تحليل منتج</button><button class="btn tab" data-tab="saved" onclick="showTab('saved',this)">قائمتي المحفوظة</button><button class="btn tab" data-tab="roadmap" onclick="showTab('roadmap',this)">خطوات التنفيذ</button></div>
+ <section id="discover" class="tabcontent">
+  <div class="panel"><h3>فلترة الفرص</h3><div class="filters">
+   <div class="field"><label>ابحث عن منتج أو فئة</label><input id="search" placeholder="مثال: تنظيم المنزل، إكسسوارات السيارة" oninput="renderProducts()"></div>
+   <div class="field"><label>الفئة</label><select id="category" onchange="renderProducts()"><option value="">كل الفئات</option><option>المنزل والتنظيم</option><option>السيارات</option><option>العناية الشخصية</option><option>الرياضة</option><option>إكسسوارات الهاتف</option><option>الأطفال</option><option>الحيوانات الأليفة</option></select></div>
+   <div class="field"><label>الترتيب</label><select id="sort" onchange="renderProducts()"><option value="score">الأعلى تقييماً</option><option value="margin">هامش الربح المحتمل</option><option value="competition">الأقل منافسة</option></select></div>
+  </div></div>
+  <div id="productGrid" class="grid"></div>
+ </section>
+ <section id="analyze" class="tabcontent hidden">
+  <div class="panel"><h3>حاسبة جدوى المنتج</h3><p class="small">أدخل أسعاراً حقيقية من المورد وشركة التوصيل، وقدّر تكلفة الإعلان لكل طلب ناجح. لا تعتمد على سعر بيع المنافس وحده.</p>
+   <div class="formgrid">
+    <div class="field"><label>اسم المنتج</label><input id="aName" placeholder="اسم المنتج"></div>
+    <div class="field"><label>سعر الشراء للوحدة (دج)</label><input id="aCost" type="number" min="0" value="800"></div>
+    <div class="field"><label>سعر البيع المقترح (دج)</label><input id="aPrice" type="number" min="0" value="2490"></div>
+    <div class="field"><label>التوصيل ذهاباً (دج)</label><input id="aShip" type="number" min="0" value="500"></div>
+    <div class="field"><label>تكلفة الإرجاع (دج)</label><input id="aReturnShip" type="number" min="0" value="300"></div>
+    <div class="field"><label>التغليف ومصاريف الطلب (دج)</label><input id="aPack" type="number" min="0" value="100"></div>
+    <div class="field"><label>تكلفة الإعلان لكل طلب ناجح (دج)</label><input id="aAds" type="number" min="0" value="400"></div>
+    <div class="field"><label>نسبة الإلغاء قبل الشحن (%)</label><input id="aCancel" type="number" min="0" max="100" value="10"></div>
+    <div class="field"><label>نسبة المرتجعات من المشحون (%)</label><input id="aReturns" type="number" min="0" max="100" value="10"></div>
+    <div class="field"><label>نسبة تلف المنتج المرتجع (%)</label><input id="aDamage" type="number" min="0" max="100" value="5"></div>
+    <div class="field"><label>عدد الطلبات المسجلة للتوقع</label><input id="aOrders" type="number" min="1" value="100"></div>
+   </div>
+   <div class="actions-row"><button class="btn primary" onclick="analyze()">احسب الجدوى</button><button class="btn secondary" onclick="resetAnalysis()">إعادة ضبط</button></div>
+   <div id="analysisResult"></div>
+  </div>
+ </section>
+ <section id="saved" class="tabcontent hidden"><div class="panel"><h3>قائمتي المحفوظة</h3><p class="small">تُحفظ البيانات محلياً في هذا المتصفح فقط، ولا تنتقل تلقائياً إلى هاتف أو جهاز آخر.</p><div id="savedList"></div></div></section>
+ <section id="roadmap" class="tabcontent hidden">
+  <div class="panel"><h3>مسار اختبار المنتج من الفكرة إلى البيع</h3><div class="steps">
+   <div class="step"><b>1. اكتشاف الفكرة</b><span>اختر منتجاً يحل مشكلة واضحة وله استخدام مفهوم.</span></div>
+   <div class="step"><b>2. التحقق من الطلب</b><span>راقب نتائج البحث والتفاعل والتعليقات والأسئلة المتكررة، لا المشاهدات فقط.</span></div>
+   <div class="step"><b>3. تحليل المنافسة</b><span>سجّل أسعار 5 منافسين، عروضهم، جودة المحتوى ونقاط ضعفهم.</span></div>
+   <div class="step"><b>4. التوريد والحساب</b><span>اطلب عينة، تحقق من الجودة والتوفر، ثم احسب الربح بعد كل التكاليف.</span></div>
+   <div class="step"><b>5. اختبار محدود</b><span>اختبر كمية صغيرة وميزانية محددة، ثم قِس تكلفة الطلب الناجح والمرتجعات.</span></div>
+  </div></div>
+  <div class="panel"><h3>قائمة التحقق قبل شراء المخزون</h3><div id="checklist"></div><p class="small">لا تعتبر المنتج رابحاً قبل اختبار طلبات فعلية وتسليمات ناجحة، وليس مجرد رسائل أو طلبات مسجلة.</p></div>
+ </section>
+</div>
+</main>
+<footer>PRODUCT HUNTER · أداة مساعدة لاتخاذ القرار وليست ضماناً للربح.</footer>
+<script>
+const KEY='BOUDANA26', LICENSE='ph_license_v1', SAVED='ph_saved_v1';
+const products=[
+{id:1,name:'منظمات الأدراج والخزائن',cat:'المنزل والتنظيم',demand:4,competition:3,margin:4,ship:4,risk:2,price:2490,cost:750,desc:'منتج عملي لمعالجة الفوضى المنزلية؛ اختبر المقاسات والخامة وسهولة العرض بالفيديو.'},
+{id:2,name:'مصابيح LED قابلة للشحن',cat:'المنزل والتنظيم',demand:4,competition:4,margin:3,ship:4,risk:3,price:2990,cost:1100,desc:'قيمة الاستخدام واضحة، لكن الجودة والبطارية والضمان عوامل حاسمة.'},
+{id:3,name:'حامل هاتف للسيارة',cat:'السيارات',demand:4,competition:5,margin:3,ship:5,risk:2,price:1990,cost:500,desc:'سهل الشحن والشرح، لكن المنافسة مرتفعة ويجب التميز بالثبات والتوافق.'},
+{id:4,name:'منظم صندوق السيارة',cat:'السيارات',demand:3,competition:3,margin:4,ship:3,risk:2,price:2990,cost:950,desc:'يعالج مشكلة التخزين؛ افحص حجم الطرد وتأثيره على تكلفة التوصيل.'},
+{id:5,name:'فرشاة تنظيف كهربائية',cat:'المنزل والتنظيم',demand:4,competition:4,margin:4,ship:3,risk:4,price:3990,cost:1450,desc:'قابلة للعرض قبل/بعد؛ اختبر قوة المحرك والملحقات ومعدل الأعطال.'},
+{id:6,name:'أداة تدليك واسترخاء غير طبية',cat:'العناية الشخصية',demand:3,competition:4,margin:3,ship:4,risk:3,price:3490,cost:1300,desc:'تحتاج وصفاً واقعياً دون ادعاءات علاجية، مع فحص الجودة والسلامة.'},
+{id:7,name:'حبال مقاومة رياضية',cat:'الرياضة',demand:3,competition:3,margin:4,ship:5,risk:2,price:2490,cost:650,desc:'خفيفة وسهلة الشحن؛ تحقق من مقاومة الشد وجودة نقاط التثبيت.'},
+{id:8,name:'حامل ومُنظّم مكتب للهاتف',cat:'إكسسوارات الهاتف',demand:3,competition:4,margin:3,ship:5,risk:2,price:1790,cost:450,desc:'منتج صغير منخفض تكلفة الشحن؛ قد يحتاج عرضاً مبتكراً لتبرير الشراء.'},
+{id:9,name:'علبة تنظيم مستحضرات التجميل',cat:'العناية الشخصية',demand:3,competition:3,margin:4,ship:3,risk:2,price:2990,cost:900,desc:'يعتمد على جودة التشطيب والحجم؛ انتبه لاحتمال الكسر أثناء النقل.'},
+{id:10,name:'ألعاب تعليمية بسيطة للأطفال',cat:'الأطفال',demand:4,competition:3,margin:3,ship:4,risk:3,price:2790,cost:950,desc:'تحتاج تحديد الفئة العمرية والتحقق من سلامة المواد والقطع الصغيرة.'},
+{id:11,name:'أداة إزالة شعر الحيوانات من الأثاث',cat:'الحيوانات الأليفة',demand:2,competition:2,margin:4,ship:5,risk:2,price:1990,cost:400,desc:'فكرة متخصصة؛ الطلب المحتمل محدود نسبياً ويجب إثبات وجود الشريحة.'},
+{id:12,name:'أكياس حفظ وتنظيم الملابس',cat:'المنزل والتنظيم',demand:3,competition:3,margin:4,ship:4,risk:2,price:2290,cost:600,desc:'يمكن بيعها كحزمة؛ اختبر جودة السحاب والسعة الفعلية.'}
+];
+function score(p){return Math.round((p.demand*25+p.margin*25+(6-p.competition)*20+p.ship*15+(6-p.risk)*15)/5)}
+function renderProducts(){let q=document.getElementById('search').value.toLowerCase(),c=document.getElementById('category').value,s=document.getElementById('sort').value;let arr=products.filter(p=>(p.name+' '+p.cat).toLowerCase().includes(q)&&(!c||p.cat===c));arr.sort((a,b)=>s==='margin'?b.margin-a.margin:s==='competition'?a.competition-b.competition:score(b)-score(a));document.getElementById('productGrid').innerHTML=arr.map(p=>`<article class="product"><div class="meta"><span class="pill">${p.cat}</span><span class="pill">فرضية أولية</span></div><h4>${p.name}</h4><div class="score">${score(p)}<small> / 100 · تقييم مبدئي</small></div><div class="stats"><div class="stat"><b>${p.demand}/5</b><span>طلب مفترض</span></div><div class="stat"><b>${p.competition}/5</b><span>منافسة مفترضة</span></div><div class="stat"><b>${p.margin}/5</b><span>قابلية هامش</span></div></div><p>${p.desc}</p><p><b>سعر بيع افتراضي:</b> ${p.price.toLocaleString('ar-DZ')} دج · <b>شراء افتراضي:</b> ${p.cost.toLocaleString('ar-DZ')} دج</p><div class="actions"><button class="btn primary" onclick="useProduct(${p.id})">حلّل الجدوى</button><button class="btn secondary" onclick="saveProduct(${p.id})">حفظ</button></div></article>`).join('')||'<div class="panel">لا توجد نتائج مطابقة.</div>'}
+function showTab(id,btn){document.querySelectorAll('.tabcontent').forEach(x=>x.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));btn.classList.add('active');if(id==='saved')renderSaved()}
+function useProduct(id){let p=products.find(x=>x.id===id);document.getElementById('aName').value=p.name;document.getElementById('aCost').value=p.cost;document.getElementById('aPrice').value=p.price;showTab('analyze',document.querySelector('[data-tab="analyze"]'));analyze()}
+function analyze(){let v=id=>Number(document.getElementById(id).value)||0;let name=document.getElementById('aName').value||'المنتج';let cost=v('aCost'),price=v('aPrice'),ship=v('aShip'),retShip=v('aReturnShip'),pack=v('aPack'),ads=v('aAds'),cancel=Math.min(100,v('aCancel'))/100,returns=Math.min(100,v('aReturns'))/100,damage=Math.min(100,v('aDamage'))/100,n=Math.max(1,v('aOrders'));let shipped=n*(1-cancel),returned=shipped*returns,success=shipped-returned;let revenue=success*price,goods=success*cost+returned*cost*damage,delivery=shipped*ship,returnCost=returned*retShip,packing=shipped*pack,adcost=success*ads,total=goods+delivery+returnCost+packing+adcost,profit=revenue-total,margin=revenue?profit/revenue*100:0,per=success?profit/success:0;let fmt=x=>Math.round(x).toLocaleString('ar-DZ')+' دج';let cls=profit>0?'good':'bad';document.getElementById('analysisResult').innerHTML=`<div class="result"><h4>نتيجة تحليل: ${name}</h4><div class="stats"><div class="stat"><b class="${cls}">${fmt(profit)}</b><span>صافي الربح التقديري</span></div><div class="stat"><b>${margin.toFixed(1)}%</b><span>هامش الربح</span></div><div class="stat"><b>${fmt(per)}</b><span>ربح كل طلب ناجح</span></div></div><div class="resultline"><span>الطلبات المسجلة</span><b>${n}</b></div><div class="resultline"><span>ملغاة قبل الشحن</span><b>${(n*cancel).toFixed(1)}</b></div><div class="resultline"><span>طلبات مشحونة</span><b>${shipped.toFixed(1)}</b></div><div class="resultline"><span>مرتجعة</span><b>${returned.toFixed(1)}</b></div><div class="resultline"><span>طلبات ناجحة</span><b>${success.toFixed(1)}</b></div><div class="resultline"><span>الإيرادات</span><b>${fmt(revenue)}</b></div><div class="resultline"><span>تكلفة البضاعة مع التلف المفترض</span><b>${fmt(goods)}</b></div><div class="resultline"><span>التوصيل ذهاباً</span><b>${fmt(delivery)}</b></div><div class="resultline"><span>الإرجاع</span><b>${fmt(returnCost)}</b></div><div class="resultline"><span>التغليف</span><b>${fmt(packing)}</b></div><div class="resultline"><span>الإعلانات</span><b>${fmt(adcost)}</b></div><div class="resultline"><span><b>إجمالي التكاليف</b></span><b>${fmt(total)}</b></div><p class="small">${profit>0?'الأرقام تشير إلى ربح افتراضي وفق المدخلات. اختبر عينة وطلبات مسلّمة قبل التوسع.':'المنتج خاسر وفق المدخلات الحالية. عدّل التكلفة أو السعر أو أداء الإعلان قبل التفكير في المخزون.'} الحساب يفترض أن المنتج المرتجع القابل للبيع لا يتحمل تكلفة بضاعة نهائية، ويضيف تكلفة البضاعة فقط للمرتجع التالف بنسبة التلف المدخلة. لا يشمل الضرائب والرواتب والمصاريف الثابتة.</p><div class="actions-row"><button class="btn gold" onclick="saveAnalysis()">حفظ هذا التحليل</button></div></div>`;window.lastAnalysis={name,profit,margin,price,cost,ship,ads,returns:v('aReturns'),date:new Date().toISOString()}}
+function resetAnalysis(){['aName','aCost','aPrice','aShip','aReturnShip','aPack','aAds','aCancel','aReturns','aDamage','aOrders'].forEach((id,i)=>document.getElementById(id).value=['',800,2490,500,300,100,400,10,10,5,100][i]);document.getElementById('analysisResult').innerHTML=''}
+function getSaved(){try{return JSON.parse(localStorage.getItem(SAVED)||'[]')}catch(e){return []}}
+function saveProduct(id){let p=products.find(x=>x.id===id),a=getSaved();if(!a.some(x=>x.type==='product'&&x.id===id)){a.push({...p,type:'product'});localStorage.setItem(SAVED,JSON.stringify(a))}alert('تم حفظ المنتج في قائمتك على هذا الجهاز.')}
+function saveAnalysis(){if(!window.lastAnalysis)return;let a=getSaved();a.push({...window.lastAnalysis,type:'analysis'});localStorage.setItem(SAVED,JSON.stringify(a));alert('تم حفظ التحليل.')}
+function renderSaved(){let a=getSaved();document.getElementById('savedList').innerHTML=a.length?a.map((x,i)=>`<div class="resultline"><span><b>${x.name}</b><br><small>${x.type==='analysis'?'تحليل · '+new Date(x.date).toLocaleDateString('ar-DZ'):'منتج مقترح'}</small></span><span>${x.type==='analysis'?'الربح: '+Math.round(x.profit).toLocaleString('ar-DZ')+' دج':'تقييم: '+score(x)+'/100'}</span><button class="btn secondary" onclick="removeSaved(${i})">حذف</button></div>`).join(''):'<p class="small">لم تحفظ أي منتج أو تحليل بعد.</p>'}
+function removeSaved(i){let a=getSaved();a.splice(i,1);localStorage.setItem(SAVED,JSON.stringify(a));renderSaved()}
+function copyText(t){navigator.clipboard?.writeText(t).then(()=>alert('تم النسخ')).catch(()=>alert(t))}
+function activate(){let x=document.getElementById('licenseInput').value.trim().toUpperCase();if(x===KEY){localStorage.setItem(LICENSE,'active');unlock()}else document.getElementById('gateMsg').textContent='رمز التفعيل غير صحيح.'}
+function unlock(){document.getElementById('gate').classList.add('hidden');document.getElementById('app').classList.remove('hidden');renderProducts();renderChecklist()}
+function renderChecklist(){let items=['تحققت من وجود طلب حقيقي عبر البحث والتعليقات والأسئلة.','قارنت خمسة منافسين وسجلت الأسعار والعروض.','حصلت على سعر مورد واضح وعينة لفحص الجودة.','حسبت تكلفة التوصيل والمرتجعات والإعلان.','تأكدت من القيود القانونية ومتطلبات السلامة للمنتج.','حددت كمية اختبار صغيرة وميزانية لا أتجاوزها.'];document.getElementById('checklist').innerHTML=items.map((x,i)=>`<label style="display:block;padding:9px;border-bottom:1px solid #edf0f4;font-size:13px"><input type="checkbox"> ${x}</label>`).join('')}
+if(localStorage.getItem(LICENSE)==='active')unlock();
+</script>
+</body>
+</html>
