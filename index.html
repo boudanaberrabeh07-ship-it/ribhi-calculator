@@ -1,1 +1,238 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رِبحي | حاسبة أرباح التجارة الإلكترونية</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f9;color:#17243a;font-family:Arial,sans-serif}
+header{background:#142b49;color:white;padding:25px 6%;border-bottom:4px solid #20b58a}
+header h1{margin:0;font-size:30px}
+header p{color:#c6d5e7;margin:9px 0 0}
+main{max-width:1050px;margin:30px auto;padding:0 18px}
+.intro{margin-bottom:22px}
+.intro h2{font-size:23px;margin-bottom:7px}
+.intro p{color:#718096;line-height:1.7}
+.panel{background:white;border:1px solid #e4e9f0;border-radius:14px;padding:23px;margin-bottom:20px}
+.panel h3{margin:0 0 20px;font-size:18px}
+.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.field label{display:block;font-size:13px;font-weight:bold;margin-bottom:8px;color:#46566c}
+.field input{width:100%;padding:13px;border:1px solid #dce3ed;border-radius:8px;font-size:16px;outline:none}
+.field input:focus{border-color:#168b70}
+.hint{font-size:11px;color:#8793a5;margin-top:5px}
+button{border:0;border-radius:9px;background:#168b70;color:white;padding:15px 25px;font-size:16px;font-weight:bold;cursor:pointer;width:100%;margin-top:20px}
+button:hover{background:#11745d}
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.result{padding:18px;border-radius:11px;background:#f3f6fa}
+.result span{font-size:12px;color:#718096}
+.result strong{display:block;font-size:23px;margin-top:10px;direction:ltr;text-align:right}
+.profit{background:#e8f7f1}
+.profit strong{color:#07845f}
+.negative{background:#fff0ef}
+.negative strong{color:#c0392b}
+.status{margin-top:16px;font-weight:bold}
+.details{line-height:2.2;color:#526176}
+.details strong{color:#17243a}
+.note{font-size:12px;color:#78869a;line-height:1.8;margin-top:15px}
+footer{text-align:center;padding:25px;color:#8793a5;font-size:12px}
+@media(max-width:650px){
+.fields{grid-template-columns:1fr}
+.results{grid-template-columns:repeat(2,1fr)}
+.result strong{font-size:19px}
+header h1{font-size:25px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>رِبحي | RIBHI</h1>
+<p>حاسبة الأرباح الحقيقية للتجارة الإلكترونية</p>
+</header>
+
+<main>
+<div class="intro">
+<h2>هل تعرف كم تربح فعلاً؟</h2>
+<p>أدخل تكاليف تجارتك واحسب صافي أرباحك بعد الإعلانات والتوصيل والتغليف والطلبات الملغاة والمرتجعة.</p>
+</div>
+
+<section class="panel">
+<h3>01 — بيانات المبيعات والتكاليف</h3>
+<div class="fields">
+
+<div class="field">
+<label>إجمالي الطلبات</label>
+<input id="orders" type="number" min="1" value="100">
+</div>
+
+<div class="field">
+<label>سعر بيع المنتج (دج)</label>
+<input id="price" type="number" min="0" value="2500">
+</div>
+
+<div class="field">
+<label>تكلفة شراء المنتج (دج)</label>
+<input id="product" type="number" min="0" value="1000">
+</div>
+
+<div class="field">
+<label>إجمالي تكلفة الإعلانات (دج)</label>
+<input id="ads" type="number" min="0" value="15000">
+</div>
+
+<div class="field">
+<label>التوصيل للطلب الناجح (دج)</label>
+<input id="delivery" type="number" min="0" value="500">
+</div>
+
+<div class="field">
+<label>تكلفة الطلب المرتجع (دج)</label>
+<input id="returnCost" type="number" min="0" value="300">
+</div>
+
+<div class="field">
+<label>التغليف لكل طلب مُرسل (دج)</label>
+<input id="packaging" type="number" min="0" value="50">
+</div>
+
+<div class="field">
+<label>نسبة الطلبات الملغاة قبل الشحن (%)</label>
+<input id="cancel" type="number" min="0" max="100" value="10">
+</div>
+
+<div class="field">
+<label>نسبة المرتجعات من الطلبات المشحونة (%)</label>
+<input id="returns" type="number" min="0" max="100" value="8">
+</div>
+
+</div>
+<button onclick="calculate()">احسب أرباحي الآن</button>
+</section>
+
+<section class="panel">
+<h3>02 — النتائج المالية</h3>
+<div class="results">
+<div class="result profit" id="profitCard">
+<span>صافي الربح</span>
+<strong id="profit">0 دج</strong>
+</div>
+<div class="result">
+<span>هامش الربح</span>
+<strong id="margin">0%</strong>
+</div>
+<div class="result">
+<span>تكلفة اكتساب الطلب</span>
+<strong id="cac">0 دج</strong>
+</div>
+<div class="result">
+<span>نقطة التعادل (سعر البيع)</span>
+<strong id="breakEven">0 دج</strong>
+</div>
+<div class="result">
+<span>الربح المتوقع لكل 100 طلب</span>
+<strong id="projection">0 دج</strong>
+</div>
+<div class="result">
+<span>عدد الطلبات الناجحة</span>
+<strong id="success">0</strong>
+</div>
+</div>
+<div class="status" id="status"></div>
+</section>
+
+<section class="panel">
+<h3>03 — تحليل الطلبات</h3>
+<div class="details">
+<div>الطلبات الملغاة قبل الشحن: <strong id="cancelled">0</strong></div>
+<div>الطلبات المشحونة: <strong id="shipped">0</strong></div>
+<div>الطلبات المرتجعة: <strong id="returned">0</strong></div>
+<div>الطلبات الناجحة: <strong id="successful">0</strong></div>
+<div>إجمالي الإيرادات: <strong id="revenue">0 دج</strong></div>
+<div>إجمالي التكاليف: <strong id="expenses">0 دج</strong></div>
+</div>
+<p class="note">
+ملاحظة: تفترض الحاسبة أن الطلب الملغى يُلغى قبل الشحن، وأن المنتج المرتجع يعود صالحاً لإعادة البيع، لذلك لا تُحتسب تكلفة شرائه مرة ثانية. تُحتسب تكلفة التغليف لكل طلب مشحون، وتكلفة التوصيل العكسي لكل طلب مرتجع. لا تشمل الحسابات الضرائب أو المصاريف الثابتة غير المدخلة.
+</p>
+</section>
+</main>
+
+<footer>رِبحي RIBHI © 2026 — أدر تجارتك بالأرقام</footer>
+
+<script>
+const ids = ["orders","price","product","ads","delivery","returnCost","packaging","cancel","returns"];
+
+function val(id){
+ return Number(document.getElementById(id).value);
+}
+
+function money(n){
+ return new Intl.NumberFormat("ar-DZ",{
+ maximumFractionDigits:0
+ }).format(Math.round(n))+" دج";
+}
+
+function calculate(){
+ const v={};
+ ids.forEach(id=>v[id]=val(id));
+
+ const valid = ids.every(id=>
+  Number.isFinite(v[id]) && v[id]>=0
+ );
+
+ if(!valid || v.orders<=0 ||
+ v.cancel>100 || v.returns>100){
+  alert("يرجى إدخال أرقام صحيحة ومراجعة النسب المئوية.");
+  return;
+ }
+
+ const cancelled=v.orders*v.cancel/100;
+ const shipped=v.orders-cancelled;
+ const returned=shipped*v.returns/100;
+ const successful=shipped-returned;
+
+ const revenue=successful*v.price;
+ const productCost=successful*v.product;
+ const deliveryCost=successful*v.delivery;
+ const returnCost=returned*v.returnCost;
+ const packagingCost=shipped*v.packaging;
+
+ const expenses=v.ads+productCost+
+ deliveryCost+returnCost+packagingCost;
+
+ const profit=revenue-expenses;
+ const margin=revenue>0?profit/revenue*100:0;
+ const cac=v.ads/v.orders;
+ const breakEven=successful>0?
+ (expenses/successful):0;
+ const projection=profit/v.orders*100;
+
+ document.getElementById("profit").textContent=money(profit);
+ document.getElementById("margin").textContent=margin.toFixed(1)+"%";
+ document.getElementById("cac").textContent=money(cac);
+ document.getElementById("breakEven").textContent=money(breakEven);
+ document.getElementById("projection").textContent=money(projection);
+ document.getElementById("success").textContent=successful.toFixed(1);
+
+ document.getElementById("cancelled").textContent=cancelled.toFixed(1);
+ document.getElementById("shipped").textContent=shipped.toFixed(1);
+ document.getElementById("returned").textContent=returned.toFixed(1);
+ document.getElementById("successful").textContent=successful.toFixed(1);
+ document.getElementById("revenue").textContent=money(revenue);
+ document.getElementById("expenses").textContent=money(expenses);
+
+ const card=document.getElementById("profitCard");
+ card.className="result "+(profit>=0?"profit":"negative");
+
+ document.getElementById("status").textContent=
+ profit>0?"✓ تجارتك تحقق أرباحاً وفق هذه البيانات.":
+ profit<0?"⚠ تجارتك تسجل خسارة. راجع تكاليفك وأسعارك.":
+ "تجارتك عند نقطة التعادل.";
+}
+
+calculate();
+</script>
+</body>
+</html>
+
