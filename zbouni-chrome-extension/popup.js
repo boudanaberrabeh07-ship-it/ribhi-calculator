@@ -5,12 +5,12 @@ const statuses = [
 let leads = [];
 
 async function loadLeads(){
-  const data = await chrome.storage.local.get({zbouniLeads:[]});
-  leads = Array.isArray(data.zbouniLeads) ? data.zbouniLeads : [];
+  const data = await chrome.storage.local.get({leadleakLeads:[]});
+  leads = Array.isArray(data.leadleakLeads) ? data.leadleakLeads : [];
   render();
 }
 async function saveLeads(){
-  await chrome.storage.local.set({zbouniLeads:leads});
+  await chrome.storage.local.set({leadleakLeads:leads});
   render();
 }
 function escapeHtml(value=""){
