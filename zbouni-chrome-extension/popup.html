@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>زبوني</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand"><span class="mark">ز</span><div><strong>زبوني</strong><small>ZBOUNI · إدارة العملاء</small></div></div>
+      <span class="local">نسخة تجريبية</span>
+    </header>
+    <section class="stats">
+      <div><b id="total">0</b><span>كل العملاء</span></div>
+      <div><b id="follow">0</b><span>للمتابعة</span></div>
+      <div><b id="won">0</b><span>تم البيع</span></div>
+    </section>
+    <section class="panel">
+      <h2>إضافة عميل محتمل</h2>
+      <form id="leadForm">
+        <label>اسم العميل<input id="name" required placeholder="مثال: متجر النور"></label>
+        <div class="two">
+          <label>رقم الهاتف<input id="phone" type="tel" placeholder="05 أو 06 أو 07"></label>
+          <label>مصدر العميل<input id="source" placeholder="فيسبوك، إنستغرام..."></label>
+        </div>
+        <label>ملاحظة<textarea id="note" rows="2" placeholder="ماذا يحتاج العميل؟"></textarea></label>
+        <div class="two">
+          <label>موعد المتابعة<input id="date" type="date"></label>
+          <button class="outline" type="button" id="pageUrl">إضافة رابط الصفحة الحالية</button>
+        </div>
+        <input type="hidden" id="url">
+        <button class="primary" type="submit">+ حفظ العميل</button>
+        <p id="formMsg" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="list-head"><h2>قائمة العملاء</h2><input id="search" class="search" placeholder="ابحث عن عميل..."></section>
+    <div id="leads" class="leads"><div class="empty">لا توجد عملاء بعد. أضف أول عميل.</div></div>
+    <footer>بيانات هذه النسخة محفوظة محليًا في هذا المتصفح فقط.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
