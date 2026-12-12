@@ -796,50 +796,18 @@ function exportHistory(){
  * Payment confirmation remains manual through CCP.
  ********************************************************/
 
-const RIBHI_LICENSE_API = "https://script.google.com/macros/s/AKfycbx7-HvgkflOdcN0SX06CYoKxitt7-A2B62i9eCif_QAIS70h6b1oOWH_XEuZL67DBMTHA/exec";
+const RIBHI_SINGLE_LICENSE_KEY = "BOUDANA26";
 const RIBHI_LICENSE_STORAGE = "ribhi_full_license_v1";
 
-function verifyRibhiKeyOnline(key){
- return new Promise((resolve,reject)=>{
-  const callbackName = "ribhiLicenseCallback_" +
-    Date.now() + "_" + Math.floor(Math.random()*100000);
-
-  const script = document.createElement("script");
-  let finished = false;
-
-  const cleanup = ()=>{
-   if(finished)return;
-   finished = true;
-   clearTimeout(timer);
-   delete window[callbackName];
-   if(script.parentNode)script.parentNode.removeChild(script);
-  };
-
-  const timer = setTimeout(()=>{
-   cleanup();
-   reject(new Error("انتهت مهلة الاتصال بخدمة التفعيل."));
-  },12000);
-
-  window[callbackName] = data=>{
-   cleanup();
-   resolve(data);
-  };
-
-  script.onerror = ()=>{
-   cleanup();
-   reject(new Error("تعذر الاتصال بخدمة التفعيل."));
-  };
-
-  const params = new URLSearchParams({
-   action:"verify",
-   key:key,
-   callback:callbackName,
-   t:String(Date.now())
-  });
-
-  script.src = RIBHI_LICENSE_API + "?" + params.toString();
-  document.body.appendChild(script);
- });
+function verifyRibhiKey(key){
+ const normalized = String(key || "").trim().toUpperCase();
+ return {
+  success: true,
+  active: normalized === RIBHI_SINGLE_LICENSE_KEY,
+  message: normalized === RIBHI_SINGLE_LICENSE_KEY
+    ? "الترخيص صحيح"
+    : "رمز التفعيل غير صحيح."
+ };
 }
 
 function setLicenseMessage(message,isError){
@@ -876,10 +844,10 @@ async function activateRibhiLicense(){
 
  button.disabled = true;
  button.textContent = "جارٍ التحقق...";
- setLicenseMessage("نتحقق من الرمز عبر خادم التراخيص...");
+ setLicenseMessage("جارٍ التحقق من رمز التفعيل...");
 
  try{
-  const result = await verifyRibhiKeyOnline(key);
+  const result = await verifyRibhiKey(key);
 
   if(result && result.success && result.active){
    localStorage.setItem(RIBHI_LICENSE_STORAGE,key);
@@ -912,10 +880,10 @@ async function checkSavedRibhiLicense(){
   return;
  }
 
- setLicenseMessage("جارٍ التحقق من صلاحية ترخيص هذا الجهاز...");
+ setLicenseMessage("جارٍ فحص رمز التفعيل المحفوظ...");
 
  try{
-  const result = await verifyRibhiKeyOnline(savedKey);
+  const result = await verifyRibhiKey(savedKey);
 
   if(result && result.success && result.active){
    unlockRibhiApp();
@@ -925,7 +893,7 @@ async function checkSavedRibhiLicense(){
   }
  }catch(error){
   setLicenseMessage(
-   "تعذر الاتصال بخادم التراخيص. أعد تحميل الصفحة أو تحقق من الإنترنت.",
+   "تعذر إتمام التحقق. أعد المحاولة.",
    true
   );
  }
