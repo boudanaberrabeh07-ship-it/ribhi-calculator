@@ -2,12 +2,15 @@
   "manifest_version": 3,
   "name": "LeadLeak",
   "short_name": "LeadLeak",
-  "description": "إدارة العملاء المحتملين ومتابعة المبيعات من متصفح Chrome.",
-  "version": "1.0.0",
-  "permissions": [
-    "storage",
-    "activeTab"
-  ],
+  "description": "إدارة العملاء المحتملين ومتابعة المحادثات غير المجابة على WhatsApp Web.",
+  "version": "1.1.0",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "content_scripts": [{
+    "matches": ["https://web.whatsapp.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }],
   "action": {
     "default_title": "LeadLeak",
     "default_popup": "popup.html"
