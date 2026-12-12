@@ -1,6 +1,6 @@
-# زبوني | ZBOUNI — Chrome Extension
+# LeadLeak — Chrome Extension
 
-إضافة Chrome تجريبية لإدارة العملاء المحتملين.
+LeadLeak is a Chrome extension MVP for managing and following up with prospective customers.
 
 ## التثبيت المحلي
 1. نزّل مجلد `zbouni-chrome-extension` كاملًا إلى جهازك.
