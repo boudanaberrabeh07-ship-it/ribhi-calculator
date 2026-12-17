@@ -2,15 +2,35 @@
   "country": "DZ",
   "source": "https://trends.google.com/trending/rss?geo=DZ",
   "source_label": "Google Trends — Algeria",
-  "updated_at": "2026-12-17T00:10:25.195658+00:00",
+  "updated_at": "2026-12-17T05:57:48.824584+00:00",
   "items": [
     {
-      "title": "تبون",
+      "title": "ccp",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "paiement",
       "category": "غير مصنف — راجع الإشارة",
       "traffic": "200+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Wed, 16 Dec 2026 15:00:00 -0800",
+      "published": "Wed, 16 Dec 2026 20:10:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "algérie 360",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Wed, 16 Dec 2026 20:00:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     },
@@ -55,6 +75,16 @@
       "evidence_level": "search_interest_not_sales"
     },
     {
+      "title": "نادي روما للسيدات ضد ريال مدريد للسيدات",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Wed, 16 Dec 2026 12:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
       "title": "psv eindhoven – vitesse",
       "category": "غير مصنف — راجع الإشارة",
       "traffic": "100+",
@@ -71,36 +101,6 @@
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Wed, 16 Dec 2026 12:20:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "كريستال بالاس ضد سندرلاند",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Wed, 16 Dec 2026 12:20:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "rayo majadahonda – osasuna",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "1000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Wed, 16 Dec 2026 12:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "associazione sportiva roma – real madrid club de fútbol",
-      "category": "الرياضة",
-      "traffic": "500+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Wed, 16 Dec 2026 12:00:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     }
