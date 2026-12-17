@@ -2,105 +2,105 @@
   "country": "DZ",
   "source": "https://trends.google.com/trending/rss?geo=DZ",
   "source_label": "Google Trends — Algeria",
-  "updated_at": "2026-12-17T13:13:58.399882+00:00",
+  "updated_at": "2026-12-17T22:09:54.477848+00:00",
   "items": [
     {
-      "title": "iphone",
-      "category": "إكسسوارات الهاتف",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 17 Dec 2026 02:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "مدافع",
+      "title": "oscar naasei",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 17 Dec 2026 01:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "تيدي بولهندي",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "500+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 17 Dec 2026 00:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "pierre palmade",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 17 Dec 2026 00:20:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "efootball",
-      "category": "الرياضة",
       "traffic": "100+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 17 Dec 2026 00:10:00 -0800",
+      "published": "Thu, 17 Dec 2026 14:00:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     },
     {
-      "title": "microcrédit",
+      "title": "panathinaikos vs brighton",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "500+",
+      "traffic": "100+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 17 Dec 2026 00:00:00 -0800",
+      "published": "Thu, 17 Dec 2026 13:20:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     },
     {
-      "title": "calendrier ramadan 2027",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Wed, 16 Dec 2026 23:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "exportation",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Wed, 16 Dec 2026 22:30:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "وزارة التربية والتعليم",
+      "title": "كأس السوبر الإماراتي القطري",
       "category": "غير مصنف — راجع الإشارة",
       "traffic": "2000+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Wed, 16 Dec 2026 22:10:00 -0800",
+      "published": "Thu, 17 Dec 2026 13:00:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     },
     {
-      "title": "النهار الجديد",
+      "title": "ريال مدريد",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "1000+",
+      "traffic": "10000+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Wed, 16 Dec 2026 22:10:00 -0800",
+      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "koora",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 17 Dec 2026 12:30:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "kooora",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 17 Dec 2026 12:20:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "مباريات اليوم مباشر",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "200+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 17 Dec 2026 12:20:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "atalanta – mjällby",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "200+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "إلهان عمر",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 17 Dec 2026 12:00:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "غرناطة ضد أتلتيك بيلباو",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 17 Dec 2026 11:40:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     }
