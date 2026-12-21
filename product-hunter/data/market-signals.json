@@ -2,8 +2,88 @@
   "country": "DZ",
   "source": "https://trends.google.com/trending/rss?geo=DZ",
   "source_label": "Google Trends — Algeria",
-  "updated_at": "2026-12-20T21:40:09.434047+00:00",
+  "updated_at": "2026-12-21T05:46:42.810427+00:00",
   "items": [
+    {
+      "title": "الفجر",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 20 Dec 2026 21:00:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "al24 news",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 20 Dec 2026 20:40:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "maroc",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 20 Dec 2026 20:40:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "gta 6 pc",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "200+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 20 Dec 2026 14:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "classement deportivo – real madrid",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "10000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 20 Dec 2026 14:10:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "deportivo de la coruna vs real madrid standings",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "2000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 20 Dec 2026 14:10:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "un si grand soleil",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 20 Dec 2026 13:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "la liga",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "2000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 20 Dec 2026 13:40:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
     {
       "title": "كأس الاتحاد الأفريقي",
       "category": "غير مصنف — راجع الإشارة",
@@ -15,92 +95,12 @@
       "evidence_level": "search_interest_not_sales"
     },
     {
-      "title": "kylian mbappé",
+      "title": "مباشر",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
+      "traffic": "100+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 20 Dec 2026 12:50:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "أتالانتا ضد نابولي",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 20 Dec 2026 12:30:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "météo demain",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "50000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 20 Dec 2026 11:50:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "الطقس غدًا",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "10000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 20 Dec 2026 11:50:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "weather tomorrow",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "2000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 20 Dec 2026 11:50:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "usma",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "5000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 20 Dec 2026 11:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "météo pour demain",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "500+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 20 Dec 2026 11:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "coupe de la caf",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "2000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 20 Dec 2026 11:30:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "atalanta – naples",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "500+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 20 Dec 2026 11:30:00 -0800",
+      "published": "Sun, 20 Dec 2026 12:40:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     }
