@@ -2,105 +2,105 @@
   "country": "DZ",
   "source": "https://trends.google.com/trending/rss?geo=DZ",
   "source_label": "Google Trends — Algeria",
-  "updated_at": "2026-12-22T14:10:03.935527+00:00",
+  "updated_at": "2026-12-22T23:12:11.019998+00:00",
   "items": [
     {
-      "title": "dinar",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 05:50:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "إسلام سليماني",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 05:30:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "الترجي ضد الجرجيسي",
+      "title": "inter",
       "category": "غير مصنف — راجع الإشارة",
       "traffic": "200+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 05:20:00 -0800",
+      "published": "Tue, 22 Dec 2026 13:30:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     },
     {
-      "title": "niger",
+      "title": "supercoupe d'italie",
       "category": "غير مصنف — راجع الإشارة",
       "traffic": "200+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 04:50:00 -0800",
+      "published": "Tue, 22 Dec 2026 13:10:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     },
     {
-      "title": "gaz",
+      "title": "championnat",
       "category": "غير مصنف — راجع الإشارة",
       "traffic": "100+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 04:50:00 -0800",
+      "published": "Tue, 22 Dec 2026 13:00:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     },
     {
-      "title": "pont aérien",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 04:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "هبوب",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "20000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 02:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "richard lugner",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 02:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "catherine pollard",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 01:50:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "مشروع",
+      "title": "crb",
       "category": "غير مصنف — راجع الإشارة",
       "traffic": "2000+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Mon, 21 Dec 2026 22:30:00 -0800",
+      "published": "Tue, 22 Dec 2026 12:20:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "الطقس غدًا",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "20000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 12:00:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "météo demain",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "50000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 12:00:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "weather tomorrow",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "2000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 11:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "xabi alonso",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 11:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "inter milan",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "1000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 11:40:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "الإنتر ضد لاتسيو",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "1000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 11:40:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     }
