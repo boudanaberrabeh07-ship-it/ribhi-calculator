@@ -2,15 +2,85 @@
   "country": "DZ",
   "source": "https://trends.google.com/trending/rss?geo=DZ",
   "source_label": "Google Trends — Algeria",
-  "updated_at": "2026-12-22T23:12:11.019998+00:00",
+  "updated_at": "2026-12-23T06:07:05.316252+00:00",
   "items": [
     {
-      "title": "inter",
+      "title": "الطقس",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
+      "traffic": "5000+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 13:30:00 -0800",
+      "published": "Tue, 22 Dec 2026 21:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "weather",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 21:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "clint eastwood",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 21:10:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "موعد اذان الفجر",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 21:00:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "gta vi",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 19:00:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "saddam haftar",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 18:20:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "inter milan – lazio",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "2000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 17:20:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "gta 6",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Tue, 22 Dec 2026 16:00:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     },
@@ -31,76 +101,6 @@
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "crb",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "2000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 12:20:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "الطقس غدًا",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "20000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 12:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "météo demain",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "50000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 12:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "weather tomorrow",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "2000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 11:50:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "xabi alonso",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 11:50:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "inter milan",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "1000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 11:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "الإنتر ضد لاتسيو",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "1000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Tue, 22 Dec 2026 11:40:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     }
