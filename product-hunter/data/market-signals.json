@@ -2,8 +2,48 @@
   "country": "DZ",
   "source": "https://trends.google.com/trending/rss?geo=DZ",
   "source_label": "Google Trends — Algeria",
-  "updated_at": "2026-12-24T22:59:39.037753+00:00",
+  "updated_at": "2026-12-25T06:10:44.965869+00:00",
   "items": [
+    {
+      "title": "عبد المجيد تبون",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 24 Dec 2026 21:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "jean-noël barrot",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 24 Dec 2026 21:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "kick",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 24 Dec 2026 15:30:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "christmas",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 24 Dec 2026 15:30:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
     {
       "title": "combat cedric doumbe jake paul",
       "category": "غير مصنف — راجع الإشارة",
@@ -15,9 +55,19 @@
       "evidence_level": "search_interest_not_sales"
     },
     {
+      "title": "brave",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Thu, 24 Dec 2026 13:40:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
       "title": "coronavirus mers",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
+      "traffic": "500+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Thu, 24 Dec 2026 13:00:00 -0800",
@@ -27,7 +77,7 @@
     {
       "title": "jake paul vs cedric doumbe",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Thu, 24 Dec 2026 11:20:00 -0800",
@@ -51,56 +101,6 @@
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Thu, 24 Dec 2026 11:10:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "إسرائيل",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 24 Dec 2026 11:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "سيراميكا كليوباترا ضد الأهلي",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 24 Dec 2026 11:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "didier deschamps",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 24 Dec 2026 10:30:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "sahara blend",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 24 Dec 2026 10:20:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "ceramica cleopatra football club – al ahly",
-      "category": "الرياضة",
-      "traffic": "1000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Thu, 24 Dec 2026 10:00:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     }
