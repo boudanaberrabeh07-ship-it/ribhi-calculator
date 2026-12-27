@@ -2,12 +2,32 @@
   "country": "DZ",
   "source": "https://trends.google.com/trending/rss?geo=DZ",
   "source_label": "Google Trends — Algeria",
-  "updated_at": "2026-12-26T21:55:41.401946+00:00",
+  "updated_at": "2026-12-27T05:51:54.623620+00:00",
   "items": [
+    {
+      "title": "موعد اذان الفجر",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sat, 26 Dec 2026 20:40:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "السعيد شنقريحة",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "200+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sat, 26 Dec 2026 14:20:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
     {
       "title": "city",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
+      "traffic": "200+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Sat, 26 Dec 2026 13:40:00 -0800",
@@ -17,7 +37,7 @@
     {
       "title": "وزارة الدفاع الوطني",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "500+",
+      "traffic": "1000+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Sat, 26 Dec 2026 12:20:00 -0800",
@@ -77,30 +97,10 @@
     {
       "title": "newcastle – manchester city",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "10000+",
+      "traffic": "20000+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Sat, 26 Dec 2026 11:10:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "الدوري الجزائري",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sat, 26 Dec 2026 11:10:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "championnat d'algérie",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "500+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sat, 26 Dec 2026 11:00:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     }
