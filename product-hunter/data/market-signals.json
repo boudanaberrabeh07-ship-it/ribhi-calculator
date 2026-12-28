@@ -2,12 +2,72 @@
   "country": "DZ",
   "source": "https://trends.google.com/trending/rss?geo=DZ",
   "source_label": "Google Trends — Algeria",
-  "updated_at": "2026-12-27T22:21:38.079356+00:00",
+  "updated_at": "2026-12-28T06:45:54.935702+00:00",
   "items": [
+    {
+      "title": "طقس اليوم",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "1000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 27 Dec 2026 22:30:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "jeunesse sportive de kabylie",
+      "category": "الرياضة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 27 Dec 2026 22:10:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "fédération algérienne de football",
+      "category": "الرياضة",
+      "traffic": "500+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 27 Dec 2026 21:10:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "سيارة",
+      "category": "السيارات",
+      "traffic": "200+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 27 Dec 2026 20:40:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "المغرب",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "1000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 27 Dec 2026 19:30:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
     {
       "title": "classement crystal palace – arsenal",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "2000+",
+      "traffic": "5000+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Sun, 27 Dec 2026 13:10:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "premier league",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Sun, 27 Dec 2026 13:10:00 -0800",
@@ -37,70 +97,10 @@
     {
       "title": "abdelaziz rahabi",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "500+",
+      "traffic": "1000+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Sun, 27 Dec 2026 12:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "météo demain",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "20000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 27 Dec 2026 12:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "كمال أبو رية",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 27 Dec 2026 11:20:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "classement man utd – nottingham forest",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "2000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 27 Dec 2026 10:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "gianluigi donnarumma",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 27 Dec 2026 10:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "pyramids – zamalek",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "500+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 27 Dec 2026 10:20:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "crystal palace – arsenal",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "10000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Sun, 27 Dec 2026 10:10:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     }
