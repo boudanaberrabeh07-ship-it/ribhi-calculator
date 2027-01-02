@@ -2,12 +2,62 @@
   "country": "DZ",
   "source": "https://trends.google.com/trending/rss?geo=DZ",
   "source_label": "Google Trends — Algeria",
-  "updated_at": "2027-01-01T19:55:26.416376+00:00",
+  "updated_at": "2027-01-02T06:31:29.732474+00:00",
   "items": [
     {
-      "title": "ليدز ضد إيفرتون",
+      "title": "pluie",
       "category": "غير مصنف — راجع الإشارة",
       "traffic": "200+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Fri, 1 Jan 2027 22:00:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "إيران",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Fri, 1 Jan 2027 20:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "iran",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Fri, 1 Jan 2027 15:30:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "les 12 coups de midi",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Fri, 1 Jan 2027 12:50:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "gaza",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "100+",
+      "description": "",
+      "link": "https://trends.google.com/trending/rss?geo=DZ",
+      "published": "Fri, 1 Jan 2027 12:10:00 -0800",
+      "signal_type": "Google Trends search interest",
+      "evidence_level": "search_interest_not_sales"
+    },
+    {
+      "title": "boualem benhamouda",
+      "category": "غير مصنف — راجع الإشارة",
+      "traffic": "500+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Fri, 1 Jan 2027 11:40:00 -0800",
@@ -15,9 +65,9 @@
       "evidence_level": "search_interest_not_sales"
     },
     {
-      "title": "boualem benhamouda",
+      "title": "ليدز ضد إيفرتون",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
+      "traffic": "1000+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Fri, 1 Jan 2027 11:40:00 -0800",
@@ -37,7 +87,7 @@
     {
       "title": "prévision météorologique",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
+      "traffic": "200+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Fri, 1 Jan 2027 11:20:00 -0800",
@@ -47,60 +97,10 @@
     {
       "title": "leeds united – everton",
       "category": "غير مصنف — راجع الإشارة",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "description": "",
       "link": "https://trends.google.com/trending/rss?geo=DZ",
       "published": "Fri, 1 Jan 2027 11:10:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "إبراهيم مازة",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Fri, 1 Jan 2027 10:50:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "classement al nassr – al-hilal",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "10000+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Fri, 1 Jan 2027 10:40:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "نادي الاتحاد",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "500+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Fri, 1 Jan 2027 10:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "vinicius júnior",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "200+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Fri, 1 Jan 2027 10:00:00 -0800",
-      "signal_type": "Google Trends search interest",
-      "evidence_level": "search_interest_not_sales"
-    },
-    {
-      "title": "راؤول كاسترو",
-      "category": "غير مصنف — راجع الإشارة",
-      "traffic": "100+",
-      "description": "",
-      "link": "https://trends.google.com/trending/rss?geo=DZ",
-      "published": "Fri, 1 Jan 2027 10:00:00 -0800",
       "signal_type": "Google Trends search interest",
       "evidence_level": "search_interest_not_sales"
     }
